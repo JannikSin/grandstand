@@ -11,7 +11,7 @@
 //    good sections ship and the failed ones carry their own age and error
 import { existsSync, readFileSync } from "node:fs";
 import { fetchJson, saveData, DATA_DIR } from "../lib/common.mjs";
-import { normTeamSchedule } from "../../next/app/lib/espn.js";
+import { normTeamSchedule } from "../../app/lib/espn.js";
 import { buildTennis, mergeTennisLog, tennisWindowUrl, checkTennisPayload } from "./tennis.mjs";
 import { buildF1 } from "./f1.mjs";
 

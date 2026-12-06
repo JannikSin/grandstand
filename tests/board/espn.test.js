@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { normGame, normTeamSchedule, normF1Event, normTennisEvent, shortEventName, isQualifying } from "../../next/app/lib/espn.js";
+import { normGame, normTeamSchedule, normF1Event, normTennisEvent, shortEventName, isQualifying } from "../../app/lib/espn.js";
 import { fx, IDS } from "./helpers.js";
 
 test("team schedule: every event parses, record and next game are right", () => {

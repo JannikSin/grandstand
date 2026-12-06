@@ -2,7 +2,7 @@
 // drive them from fixtures. The feed gives whole tournaments; this keeps only
 // the followed players' matches, in data/tennis-log.json, and derives each
 // player's season line, last result, live match and next match from that log.
-import { normTennisEvent, isQualifying, shortEventName } from "../../next/app/lib/espn.js";
+import { normTennisEvent, isQualifying, shortEventName } from "../../app/lib/espn.js";
 
 const SITE = "https://site.api.espn.com/apis/site/v2/sports";
 const DAY = 86400000;

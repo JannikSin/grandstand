@@ -2,7 +2,7 @@
 // racing scoreboard (it has a session's order within minutes; jolpica lagged
 // qualifying by ten hours when checked). jolpica supplies only what ESPN
 // lacks: which team each driver races for.
-import { normF1Event, parseStandings } from "../../next/app/lib/espn.js";
+import { normF1Event, parseStandings } from "../../app/lib/espn.js";
 
 export { parseStandings };
 

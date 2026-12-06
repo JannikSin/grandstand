@@ -1,43 +1,47 @@
-// Data loading + the one piece of personal state (last visit, localStorage).
+// The app's whole localStorage footprint: one small key. The origin's quota
+// is shared with sibling apps, so the snapshot itself is kept in the Cache
+// API (main.js) and never here.
+import { dayKey } from "./time.js";
 
-const FILES = ["config", "airports", "tennis", "f1", "purdue", "meta"];
+const KEY = "grandstand.v2";
+const MAX_CHARS = 2000;
 
-export async function loadAll() {
-  const out = {};
-  await Promise.all(
-    FILES.map(async (name) => {
-      const res = await fetch(`./data/${name}.json`, { cache: "no-cache" });
-      if (!res.ok) throw new Error(`failed to load ${name}.json`);
-      out[name] = await res.json();
-    }),
-  );
-  return out;
-}
-
-const VISIT_KEY = "grandstand.lastVisit";
-
-/** Previous visit time; stamps now on call. Anything after it is "new".
- *  A re-open within an hour keeps the old stamp so the "while you were away"
- *  list survives a quick double-check. */
-export function takeLastVisit() {
-  let prev = null;
+function read() {
   try {
-    prev = localStorage.getItem(VISIT_KEY);
-    if (!prev || Date.now() - new Date(prev).getTime() > 3600000) {
-      localStorage.setItem(VISIT_KEY, new Date().toISOString());
-    }
+    const v = JSON.parse(localStorage.getItem(KEY) || "{}");
+    return { days: Array.isArray(v.days) ? v.days.filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)) : [], tennisAt: Number(v.tennisAt) || 0 };
   } catch {
-    /* private mode */
+    return { days: [], tennisAt: 0 };
   }
-  return prev ? new Date(prev) : null;
 }
 
-/** Sources whose last successful update is older than three days. */
-export function staleSources(meta, now = new Date()) {
-  const out = [];
-  for (const [source, m] of Object.entries(meta || {})) {
-    const ok = m?.lastSuccess ? new Date(m.lastSuccess) : null;
-    if (!ok || now.getTime() - ok.getTime() > 3 * 86400000) out.push(source);
+function write(v) {
+  try {
+    let s = JSON.stringify(v);
+    while (s.length > MAX_CHARS && v.days.length > 1) {
+      v.days.shift();
+      s = JSON.stringify(v);
+    }
+    if (s.length <= MAX_CHARS) localStorage.setItem(KEY, s);
+  } catch {
+    /* storage full or blocked: the app works without it */
   }
-  return out;
+}
+
+/** Record that the app was opened today. Returns true the first time each day. */
+export function noteOpen(now) {
+  const v = read();
+  const today = dayKey(now);
+  if (v.days.includes(today)) return false;
+  v.days = [...v.days, today].slice(-90);
+  write(v);
+  return true;
+}
+
+export const openDays = () => read().days;
+export const lastTennisBoard = () => read().tennisAt;
+export function setLastTennisBoard(at) {
+  const v = read();
+  v.tennisAt = at;
+  write(v);
 }

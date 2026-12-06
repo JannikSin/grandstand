@@ -1,10 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { normTeamSchedule, normGame, normF1Event, normTennisEvent } from "../../next/app/lib/espn.js";
-import { buildBoard, applyGame, applyF1Event, applyF1Standings, f1PointsTotal, applyTennisEvents, applyTennisMatch, bumpRecord, followedOrder, gridFor, overdue, collectItems, setsText, HOUR, DAY } from "../../next/app/lib/board.js";
-import { watchList, catchUpList, refresh, MAX_POLLS, MAX_REQUESTS, TENNIS_BOARD_EVERY } from "../../next/app/lib/live.js";
-import { clock, dayWord, until, ago, dayKey, dayDiff } from "../../next/app/lib/time.js";
+import { normTeamSchedule, normGame, normF1Event, normTennisEvent } from "../../app/lib/espn.js";
+import { buildBoard, applyGame, applyF1Event, applyF1Standings, f1PointsTotal, applyTennisEvents, applyTennisMatch, bumpRecord, followedOrder, gridFor, overdue, collectItems, setsText, HOUR, DAY } from "../../app/lib/board.js";
+import { watchList, catchUpList, refresh, MAX_POLLS, MAX_REQUESTS, TENNIS_BOARD_EVERY } from "../../app/lib/live.js";
+import { clock, dayWord, until, ago, dayKey, dayDiff } from "../../app/lib/time.js";
 import { mergeTennisLog, buildTennis } from "../../scripts/board/tennis.mjs";
 import { parseStandings, parseTeamMap, joinStandings } from "../../scripts/board/f1.mjs";
 import { fx, FOLLOWS, IDS, NOW } from "./helpers.js";

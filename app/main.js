@@ -1,85 +1,169 @@
 import { render } from "preact";
-import { useEffect, useState } from "preact/hooks";
+import { useEffect, useRef, useState } from "preact/hooks";
 import { html } from "htm/preact";
-import { loadAll, takeLastVisit, staleSources } from "./lib/store.js";
-import { getawayScore } from "./lib/getaway.js";
-import { interestScore } from "./lib/interest.js";
-import { NextUp } from "./views/nextup.js";
-import { Tennis } from "./views/tennis.js";
-import { F1 } from "./views/f1.js";
-import { Purdue } from "./views/purdue.js";
+import { buildBoard } from "./lib/board.js";
+import { startLive } from "./lib/live.js";
+import { noteOpen, lastTennisBoard, setLastTennisBoard } from "./lib/store.js";
+import { clock, longDay, ago } from "./lib/time.js";
+import { Hero, Row, Standings, Sheet } from "./views.js";
+import { DATA_URL, CACHE_PREFIX, SW_URL, HIT_URL } from "./config.js";
 
-const TABS = [
-  { id: "next", label: "Next Up" },
-  { id: "tennis", label: "Tennis" },
-  { id: "f1", label: "F1" },
-  { id: "purdue", label: "Purdue" },
-];
+const DATA_CACHE = `${CACHE_PREFIX}data-v1`;
 
-/** Attach computed scores once; views stay presentational. */
-function enrich(data) {
-  const { config, airports, tennis, f1, purdue } = data;
-  const gw = (lat, lon) => getawayScore(lat, lon, airports.airports, config.weights.getaway);
-  for (const ev of tennis.events) ev.getaway = gw(ev.lat, ev.lon);
-  for (const race of f1.races) race.getaway = gw(race.lat, race.lon);
-  for (const sport of [purdue.football, purdue.basketball]) {
-    for (const g of sport.games) {
-      g.interest = interestScore(g, g.purdueRank, config.purdue, config.weights.interest);
-    }
+/** Last good snapshot from the Cache API (instant paint, works offline). */
+async function cachedSnapshot() {
+  try {
+    const hit = await (await caches.open(DATA_CACHE)).match(DATA_URL);
+    return hit ? await hit.json() : null;
+  } catch {
+    return null;
   }
-  return data;
 }
 
-function useHashTab() {
-  const read = () => {
-    const h = location.hash.replace("#", "");
-    return TABS.some((t) => t.id === h) ? h : "next";
-  };
-  const [tab, setTab] = useState(read);
-  useEffect(() => {
-    const on = () => setTab(read());
-    addEventListener("hashchange", on);
-    return () => removeEventListener("hashchange", on);
-  }, []);
-  return tab;
+async function freshSnapshot() {
+  const res = await fetch(DATA_URL, { cache: "no-store" });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const copy = res.clone();
+  const board = await res.json();
+  if (!board || board.v !== 2 || !Array.isArray(board.teams)) throw new Error("snapshot has an unexpected shape");
+  try {
+    await (await caches.open(DATA_CACHE)).put(DATA_URL, copy);
+  } catch {
+    /* no cache available: still fine online */
+  }
+  return board;
 }
 
 function App() {
-  const [data, setData] = useState(null);
-  const [err, setErr] = useState(null);
-  const [lastVisit] = useState(takeLastVisit);
-  const tab = useHashTab();
+  const [board, setBoard] = useState(null);
+  const [now, setNow] = useState(Date.now());
+  const [open, setOpen] = useState(null);
+  const [net, setNet] = useState({ loading: true, offline: false, liveAt: null });
+  const boardRef = useRef(null);
+  const liveRef = useRef(null);
+  boardRef.current = board;
+
+  async function load() {
+    setNet((n) => ({ ...n, loading: true }));
+    try {
+      const fresh = await freshSnapshot();
+      setBoard(fresh);
+      boardRef.current = fresh;
+      setNet((n) => ({ ...n, loading: false, offline: false }));
+      liveRef.current?.kick();
+    } catch {
+      setNet((n) => ({ ...n, loading: false, offline: true }));
+    }
+  }
 
   useEffect(() => {
-    loadAll().then((d) => setData(enrich(d)), (e) => setErr(e));
+    let dead = false;
+    cachedSnapshot().then((b) => {
+      if (b && !dead && !boardRef.current) setBoard(b);
+    });
+    load();
+    const tick = setInterval(() => setNow(Date.now()), 20000);
+    const onShow = () => {
+      if (document.visibilityState !== "visible") return;
+      setNow(Date.now());
+      // A snapshot older than ten minutes is worth re-reading on return.
+      const at = Date.parse(boardRef.current?.generatedAt || "");
+      if (!boardRef.current || Date.now() - at > 600000) load();
+    };
+    document.addEventListener("visibilitychange", onShow);
+    liveRef.current = startLive({
+      getBoard: () => boardRef.current,
+      setBoard: (b) => {
+        boardRef.current = b;
+        setBoard(b);
+      },
+      onStatus: (s) => s.ok && setNet((n) => ({ ...n, liveAt: s.at })),
+      getLastTennisBoard: lastTennisBoard,
+      setLastTennisBoard,
+    });
+    if (noteOpen(Date.now())) fetch(HIT_URL, { method: "POST", mode: "no-cors", keepalive: true }).catch(() => {});
+    return () => {
+      dead = true;
+      clearInterval(tick);
+      document.removeEventListener("visibilitychange", onShow);
+      liveRef.current?.stop();
+    };
   }, []);
 
-  if (err) return html`<main><div class="empty">Data failed to load: ${String(err.message)}. Pull to refresh.</div></main>`;
-  if (!data) return html`<main><div class="empty">Loading the board…</div></main>`;
+  useEffect(() => {
+    const onKey = (e) => e.key === "Escape" && setOpen(null);
+    document.addEventListener("keydown", onKey);
+    document.documentElement.classList.toggle("has-sheet", !!open);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open]);
 
-  const stale = staleSources(data.meta);
-  const updated = [data.tennis.updated, data.f1.updated, data.purdue.updated].sort().at(-1);
+  if (!board) {
+    return html`
+      <main class="page">
+        <header class="top"><h1>${longDay(now)}</h1></header>
+        <p class="notice">
+          ${net.loading ? "Getting the scores." : "Could not reach the scores, and there is no saved copy on this phone yet. Check the connection and try again."}
+        </p>
+        ${net.loading ? null : html`<button class="refresh" type="button" onClick=${load}>Try again</button>`}
+      </main>
+    `;
+  }
+
+  const view = buildBoard(board, now);
+  const f1 = board.f1;
+  const fresh = Math.max(view.generatedAt || 0, net.liveAt || 0);
 
   return html`
-    <header class="top">
-      <h1><span class="g">G</span>RANDSTAND</h1>
-      <span class="updated mono">data ${updated}</span>
-    </header>
-    ${stale.length ? html`<div class="stale">Heads up: ${stale.join(", ")} data has not refreshed in over 3 days.</div>` : null}
-    <main>
-      ${tab === "next" && html`<${NextUp} data=${data} lastVisit=${lastVisit} />`}
-      ${tab === "tennis" && html`<${Tennis} data=${data} />`}
-      ${tab === "f1" && html`<${F1} data=${data} />`}
-      ${tab === "purdue" && html`<${Purdue} data=${data} />`}
+    <main class="page">
+      <header class="top">
+        <h1>${longDay(now)}</h1>
+      </header>
+
+      ${view.stale
+        ? html`<p class="notice">The daily snapshot is old (${view.generatedAt ? ago(view.generatedAt, now) : "no date"}). Standings and schedules may be behind. Live scores still refresh while this is open.</p>`
+        : null}
+      ${net.offline ? html`<p class="notice">Offline. Showing the copy saved ${view.generatedAt ? ago(view.generatedAt, now) : "earlier"}.</p>` : null}
+
+      ${view.empty ? html`<p class="notice">Nothing to show yet. The snapshot has no games, sessions or matches in it.</p>` : null}
+
+      <${Hero} item=${view.hero} now=${now} f1=${f1} onOpen=${setOpen} />
+
+      ${view.live.length
+        ? html`<section><h2 class="sec">Also on now</h2>${view.live.map((i) => html`<${Row} key=${i.key} item=${i} now=${now} f1=${f1} mode="live" onOpen=${setOpen} />`)}</section>`
+        : null}
+      ${view.next.length
+        ? html`<section><h2 class="sec">Coming up</h2>${view.next.map((i) => html`<${Row} key=${i.key} item=${i} now=${now} f1=${f1} mode="next" onOpen=${setOpen} />`)}</section>`
+        : null}
+      ${view.results.length
+        ? html`<section><h2 class="sec">Results</h2>${view.results.map((i) => html`<${Row} key=${i.key} item=${i} now=${now} f1=${f1} mode="result" onOpen=${setOpen} />`)}</section>`
+        : null}
+
+      <section>
+        <h2 class="sec">Standings</h2>
+        <${Standings} view=${view} now=${now} onOpen=${setOpen} />
+      </section>
+
+      ${view.quiet.length
+        ? html`<section class="quiet">${view.quiet.map((q) => html`<p key=${q.key}>${q.text}</p>`)}</section>`
+        : null}
+
+      <footer class="foot">
+        <p>
+          Updated ${fresh ? ago(fresh, now) : "never"}${net.liveAt ? "" : view.generatedAt ? ` (snapshot from ${clock(view.generatedAt)})` : ""}. Times are Eastern.
+        </p>
+        ${view.failed.map(
+          (f) => html`<p key=${f.key}>${f.key.replace(/^team:/, "")} could not be refreshed${f.since ? `; last good ${ago(Date.parse(f.since), now)}` : ""}.</p>`,
+        )}
+        <button class="refresh" type="button" onClick=${load} disabled=${net.loading}>${net.loading ? "Refreshing" : "Refresh"}</button>
+        <p class="fine">Scores and schedules from ESPN's public listings. Personal, non-commercial.</p>
+      </footer>
     </main>
-    <nav class="tabs">
-      ${TABS.map((t) => html`<a href=${`#${t.id}`} data-tab=${t.id} class=${tab === t.id ? "active" : ""}>${t.label}</a>`)}
-    </nav>
+    <${Sheet} open=${open} view=${view} board=${board} now=${now} onClose=${() => setOpen(null)} />
   `;
 }
 
 render(html`<${App} />`, document.getElementById("app"));
 
-if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("./sw.js");
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+  navigator.serviceWorker.register(SW_URL).catch(() => {});
 }
