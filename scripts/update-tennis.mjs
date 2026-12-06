@@ -35,3 +35,7 @@ await runSource("tennis", async () => {
     saveData("tennis.json", season);
   }
 });
+
+// The reworked app (next/) reads data/board.json. It is built here, after the
+// three original sources, so the scheduled workflow file needs no edit.
+await import("./board/build.mjs");

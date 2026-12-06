@@ -4,6 +4,8 @@ One board for three sports: ATP tennis, Formula 1, and Purdue football + men's b
 
 Zero-build static PWA (vendored preact + htm, no bundler), hosted on GitHub Pages. A GitHub Actions cron refreshes `data/*.json` daily; the app is just a reader.
 
+> **Rework in progress.** A rebuilt Grandstand lives in `next/` beside this one: a single scoreboard screen (live score, coming up, results, standings) for the same teams, drivers and players, with a snapshot pipeline in `scripts/board/` and live refresh in the open app. See the second half of `docs/SCHEMAS.md`. Everything below describes the original app, which stays in place until the swap.
+
 ## Views
 
 - **Next Up**: everything upcoming across the three sports in one feed, plus a "while you were away" list of results recorded since your last visit.

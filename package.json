@@ -5,7 +5,8 @@
   "description": "Dev tooling only. The app is zero-build static files; nothing here ships.",
   "type": "module",
   "scripts": {
-    "test": "node --test \"tests/*.test.js\"",
-    "update": "node scripts/update-f1.mjs && node scripts/update-purdue.mjs && node scripts/update-tennis.mjs"
+    "test": "node --test \"tests/*.test.js\" \"tests/board/*.test.js\"",
+    "update": "node scripts/update-f1.mjs && node scripts/update-purdue.mjs && node scripts/update-tennis.mjs",
+    "board": "node scripts/board/build.mjs"
   }
 }

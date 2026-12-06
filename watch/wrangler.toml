@@ -1,0 +1,12 @@
+name = "grandstand-watch"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[triggers]
+crons = ["17 */3 * * *"]
+
+# Create once with: npx wrangler kv namespace create GS
+# then paste the id it prints below.
+[[kv_namespaces]]
+binding = "GS"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
