@@ -96,3 +96,11 @@ test("names", () => {
   assert.equal(isQualifying("Qualifying 1st Round"), true);
   assert.equal(isQualifying("Round 1"), false);
 });
+
+test("the same game recorded in play and at the final", () => {
+  const live = normGame(fx("game-live.json"), "2509");
+  assert.deepEqual([live.state, live.us, live.them, live.period], ["in", 8, 5, 1]);
+  assert.equal(live.win, null);
+  const final = normGame(fx("game-final.json"), "2509");
+  assert.deepEqual([final.state, final.us, final.them, final.win], ["post", 43, 69, false]);
+});
