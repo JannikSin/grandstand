@@ -2529,22 +2529,22 @@
     "over": false,
     "season": 2026
   },
-  "generatedAt": "2026-12-06T00:34:39.394Z",
+  "generatedAt": "2026-12-06T02:56:27.204Z",
   "sources": {
     "f1": {
-      "at": "2026-12-06T00:34:39.394Z",
+      "at": "2026-12-06T02:56:27.204Z",
       "ok": true
     },
     "team:purdue-fb": {
-      "at": "2026-12-06T00:34:39.394Z",
+      "at": "2026-12-06T02:56:27.204Z",
       "ok": true
     },
     "team:purdue-mbb": {
-      "at": "2026-12-06T00:34:39.394Z",
+      "at": "2026-12-06T02:56:27.204Z",
       "ok": true
     },
     "tennis": {
-      "at": "2026-12-06T00:34:39.394Z",
+      "at": "2026-12-06T02:56:27.204Z",
       "ok": true
     }
   },
@@ -2762,7 +2762,7 @@
           "city": "Ames, IA",
           "clock": "",
           "date": "2026-12-06T01:00Z",
-          "detail": "12/5 - 8:00 PM EST",
+          "detail": "Final",
           "id": "401909777",
           "note": "",
           "opp": {
@@ -2771,15 +2771,15 @@
             "rank": null
           },
           "period": 0,
-          "state": "pre",
+          "state": "post",
           "tbd": false,
-          "them": null,
+          "them": 69,
           "tv": "ESPN",
-          "us": null,
+          "us": 43,
           "usRank": null,
           "venue": "Hilton Coliseum",
           "where": "away",
-          "win": null
+          "win": false
         },
         {
           "city": "Madison, WI",
@@ -3295,7 +3295,7 @@
       "name": "Purdue",
       "phase": "live",
       "rank": null,
-      "record": "4-5",
+      "record": "4-6",
       "schedulePending": false,
       "season": "2026-27",
       "standing": "12th in Big Ten",

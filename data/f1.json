@@ -1454,7 +1454,57 @@
       "lon": -97.6411,
       "name": "United States Grand Prix",
       "raceTime": "2026-10-25T20:00:00Z",
-      "results": null,
+      "results": {
+        "podium": [
+          {
+            "driver": "Andrea Kimi Antonelli",
+            "pos": 1,
+            "team": "Mercedes"
+          },
+          {
+            "driver": "Charles Leclerc",
+            "pos": 2,
+            "team": "Ferrari"
+          },
+          {
+            "driver": "Max Verstappen",
+            "pos": 3,
+            "team": "Red Bull"
+          }
+        ],
+        "watched": [
+          {
+            "driver": "Andrea Kimi Antonelli",
+            "pos": 1,
+            "status": "Finished",
+            "team": "Mercedes"
+          },
+          {
+            "driver": "Charles Leclerc",
+            "pos": 2,
+            "status": "Finished",
+            "team": "Ferrari"
+          },
+          {
+            "driver": "Max Verstappen",
+            "pos": 3,
+            "status": "Finished",
+            "team": "Red Bull"
+          },
+          {
+            "driver": "Lewis Hamilton",
+            "pos": 4,
+            "status": "Finished",
+            "team": "Ferrari"
+          },
+          {
+            "driver": "George Russell",
+            "pos": 8,
+            "status": "Finished",
+            "team": "Mercedes"
+          }
+        ]
+      },
       "round": 18,
       "sessions": [
         {
@@ -1489,7 +1539,57 @@
       "lon": -99.0907,
       "name": "Mexico City Grand Prix",
       "raceTime": "2026-11-01T20:00:00Z",
-      "results": null,
+      "results": {
+        "podium": [
+          {
+            "driver": "Max Verstappen",
+            "pos": 1,
+            "team": "Red Bull"
+          },
+          {
+            "driver": "Lewis Hamilton",
+            "pos": 2,
+            "team": "Ferrari"
+          },
+          {
+            "driver": "Andrea Kimi Antonelli",
+            "pos": 3,
+            "team": "Mercedes"
+          }
+        ],
+        "watched": [
+          {
+            "driver": "Max Verstappen",
+            "pos": 1,
+            "status": "Finished",
+            "team": "Red Bull"
+          },
+          {
+            "driver": "Lewis Hamilton",
+            "pos": 2,
+            "status": "Finished",
+            "team": "Ferrari"
+          },
+          {
+            "driver": "Andrea Kimi Antonelli",
+            "pos": 3,
+            "status": "Finished",
+            "team": "Mercedes"
+          },
+          {
+            "driver": "Charles Leclerc",
+            "pos": 4,
+            "status": "Finished",
+            "team": "Ferrari"
+          },
+          {
+            "driver": "George Russell",
+            "pos": 6,
+            "status": "Finished",
+            "team": "Mercedes"
+          }
+        ]
+      },
       "round": 19,
       "sessions": [
         {
@@ -1524,7 +1624,57 @@
       "lon": -46.6997,
       "name": "Brazilian Grand Prix",
       "raceTime": "2026-11-08T17:00:00Z",
-      "results": null,
+      "results": {
+        "podium": [
+          {
+            "driver": "Lando Norris",
+            "pos": 1,
+            "team": "McLaren"
+          },
+          {
+            "driver": "Max Verstappen",
+            "pos": 2,
+            "team": "Red Bull"
+          },
+          {
+            "driver": "Isack Hadjar",
+            "pos": 3,
+            "team": "Red Bull"
+          }
+        ],
+        "watched": [
+          {
+            "driver": "Max Verstappen",
+            "pos": 2,
+            "status": "Finished",
+            "team": "Red Bull"
+          },
+          {
+            "driver": "George Russell",
+            "pos": 4,
+            "status": "Finished",
+            "team": "Mercedes"
+          },
+          {
+            "driver": "Andrea Kimi Antonelli",
+            "pos": 5,
+            "status": "Finished",
+            "team": "Mercedes"
+          },
+          {
+            "driver": "Charles Leclerc",
+            "pos": 8,
+            "status": "Finished",
+            "team": "Ferrari"
+          },
+          {
+            "driver": "Lewis Hamilton",
+            "pos": 9,
+            "status": "Lapped",
+            "team": "Ferrari"
+          }
+        ]
+      },
       "round": 20,
       "sessions": [
         {
@@ -1559,7 +1709,57 @@
       "lon": -115.173,
       "name": "Las Vegas Grand Prix",
       "raceTime": "2026-11-22T04:00:00Z",
-      "results": null,
+      "results": {
+        "podium": [
+          {
+            "driver": "Max Verstappen",
+            "pos": 1,
+            "team": "Red Bull"
+          },
+          {
+            "driver": "Lando Norris",
+            "pos": 2,
+            "team": "McLaren"
+          },
+          {
+            "driver": "Oscar Piastri",
+            "pos": 3,
+            "team": "McLaren"
+          }
+        ],
+        "watched": [
+          {
+            "driver": "Max Verstappen",
+            "pos": 1,
+            "status": "Finished",
+            "team": "Red Bull"
+          },
+          {
+            "driver": "Andrea Kimi Antonelli",
+            "pos": 4,
+            "status": "Finished",
+            "team": "Mercedes"
+          },
+          {
+            "driver": "Lewis Hamilton",
+            "pos": 7,
+            "status": "Finished",
+            "team": "Ferrari"
+          },
+          {
+            "driver": "George Russell",
+            "pos": 9,
+            "status": "Finished",
+            "team": "Mercedes"
+          },
+          {
+            "driver": "Charles Leclerc",
+            "pos": 10,
+            "status": "Finished",
+            "team": "Ferrari"
+          }
+        ]
+      },
       "round": 21,
       "sessions": [
         {
@@ -1594,7 +1794,57 @@
       "lon": 51.4542,
       "name": "Qatar Grand Prix",
       "raceTime": "2026-11-29T16:00:00Z",
-      "results": null,
+      "results": {
+        "podium": [
+          {
+            "driver": "Andrea Kimi Antonelli",
+            "pos": 1,
+            "team": "Mercedes"
+          },
+          {
+            "driver": "George Russell",
+            "pos": 2,
+            "team": "Mercedes"
+          },
+          {
+            "driver": "Oscar Piastri",
+            "pos": 3,
+            "team": "McLaren"
+          }
+        ],
+        "watched": [
+          {
+            "driver": "Andrea Kimi Antonelli",
+            "pos": 1,
+            "status": "Finished",
+            "team": "Mercedes"
+          },
+          {
+            "driver": "George Russell",
+            "pos": 2,
+            "status": "Finished",
+            "team": "Mercedes"
+          },
+          {
+            "driver": "Max Verstappen",
+            "pos": 4,
+            "status": "Finished",
+            "team": "Red Bull"
+          },
+          {
+            "driver": "Lewis Hamilton",
+            "pos": 6,
+            "status": "Finished",
+            "team": "Ferrari"
+          },
+          {
+            "driver": "Charles Leclerc",
+            "pos": 7,
+            "status": "Finished",
+            "team": "Ferrari"
+          }
+        ]
+      },
       "round": 22,
       "sessions": [
         {
@@ -1660,47 +1910,47 @@
   "standings": {
     "constructors": [
       {
-        "points": 578,
+        "points": 709,
         "pos": 1,
         "team": "Mercedes"
       },
       {
-        "points": 444,
+        "points": 531,
         "pos": 2,
         "team": "Ferrari"
       },
       {
-        "points": 339,
+        "points": 456,
         "pos": 3,
-        "team": "McLaren"
-      },
-      {
-        "points": 332,
-        "pos": 4,
         "team": "Red Bull"
       },
       {
-        "points": 100,
+        "points": 456,
+        "pos": 4,
+        "team": "McLaren"
+      },
+      {
+        "points": 116,
         "pos": 5,
         "team": "RB F1 Team"
       },
       {
-        "points": 68,
+        "points": 87,
         "pos": 6,
         "team": "Alpine F1 Team"
       },
       {
-        "points": 30,
+        "points": 31,
         "pos": 7,
         "team": "Haas F1 Team"
       },
       {
-        "points": 23,
+        "points": 29,
         "pos": 8,
         "team": "Audi"
       },
       {
-        "points": 12,
+        "points": 16,
         "pos": 9,
         "team": "Williams"
       },
@@ -1713,65 +1963,65 @@
     "drivers": [
       {
         "driver": "Andrea Kimi Antonelli",
-        "points": 340,
+        "points": 427,
         "pos": 1,
         "team": "Mercedes"
       },
       {
-        "driver": "George Russell",
-        "points": 238,
+        "driver": "Max Verstappen",
+        "points": 316,
         "pos": 2,
+        "team": "Red Bull"
+      },
+      {
+        "driver": "George Russell",
+        "points": 282,
+        "pos": 3,
         "team": "Mercedes"
       },
       {
         "driver": "Lewis Hamilton",
-        "points": 229,
-        "pos": 3,
-        "team": "Ferrari"
-      },
-      {
-        "driver": "Max Verstappen",
-        "points": 221,
+        "points": 275,
         "pos": 4,
-        "team": "Red Bull"
-      },
-      {
-        "driver": "Charles Leclerc",
-        "points": 215,
-        "pos": 5,
         "team": "Ferrari"
       },
       {
         "driver": "Lando Norris",
-        "points": 201,
-        "pos": 6,
+        "points": 274,
+        "pos": 5,
         "team": "McLaren"
       },
       {
+        "driver": "Charles Leclerc",
+        "points": 256,
+        "pos": 6,
+        "team": "Ferrari"
+      },
+      {
         "driver": "Oscar Piastri",
-        "points": 138,
+        "points": 182,
         "pos": 7,
         "team": "McLaren"
       },
       {
         "driver": "Isack Hadjar",
-        "points": 97,
+        "points": 126,
         "pos": 8,
         "team": "Red Bull"
       },
       {
         "driver": "Liam Lawson",
-        "points": 75,
+        "points": 91,
         "pos": 9,
         "team": "RB F1 Team"
       },
       {
         "driver": "Pierre Gasly",
-        "points": 41,
+        "points": 52,
         "pos": 10,
         "team": "Alpine F1 Team"
       }
     ]
   },
-  "updated": "2026-10-12"
+  "updated": "2026-12-06"
 }

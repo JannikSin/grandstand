@@ -5,13 +5,17 @@
         "city": "Las Vegas, NV",
         "conferenceGame": false,
         "date": "2026-11-03T00:30Z",
-        "home": true,
+        "home": false,
         "id": "401921704",
         "opponent": "Gonzaga Bulldogs",
-        "opponentRank": null,
+        "opponentRank": 15,
         "opponentShort": "GONZ",
         "purdueRank": null,
-        "result": null,
+        "result": {
+          "oppScore": 78,
+          "purdueScore": 72,
+          "win": false
+        },
         "tv": "TNT",
         "venue": "T-Mobile Arena"
       },
@@ -25,7 +29,11 @@
         "opponentRank": null,
         "opponentShort": "VAL",
         "purdueRank": null,
-        "result": null,
+        "result": {
+          "oppScore": 83,
+          "purdueScore": 80,
+          "win": false
+        },
         "tv": "BTN",
         "venue": "Mackey Arena"
       },
@@ -39,7 +47,11 @@
         "opponentRank": null,
         "opponentShort": "ILST",
         "purdueRank": null,
-        "result": null,
+        "result": {
+          "oppScore": 59,
+          "purdueScore": 76,
+          "win": true
+        },
         "tv": "FS1",
         "venue": "Mackey Arena"
       },
@@ -53,7 +65,11 @@
         "opponentRank": null,
         "opponentShort": "OHIO",
         "purdueRank": null,
-        "result": null,
+        "result": {
+          "oppScore": 62,
+          "purdueScore": 80,
+          "win": true
+        },
         "tv": "B1G+",
         "venue": "Mackey Arena"
       },
@@ -67,7 +83,11 @@
         "opponentRank": null,
         "opponentShort": "LIP",
         "purdueRank": null,
-        "result": null,
+        "result": {
+          "oppScore": 78,
+          "purdueScore": 95,
+          "win": true
+        },
         "tv": "BTN",
         "venue": "Mackey Arena"
       },
@@ -81,7 +101,11 @@
         "opponentRank": null,
         "opponentShort": "OAK",
         "purdueRank": null,
-        "result": null,
+        "result": {
+          "oppScore": 49,
+          "purdueScore": 95,
+          "win": true
+        },
         "tv": "BTN",
         "venue": "Mackey Arena"
       },
@@ -95,7 +119,11 @@
         "opponentRank": null,
         "opponentShort": "DEP",
         "purdueRank": null,
-        "result": null,
+        "result": {
+          "oppScore": 65,
+          "purdueScore": 56,
+          "win": false
+        },
         "tv": "FS1",
         "venue": "Suncoast Credit Union Arena"
       },
@@ -109,7 +137,11 @@
         "opponentRank": null,
         "opponentShort": "OU",
         "purdueRank": null,
-        "result": null,
+        "result": {
+          "oppScore": 70,
+          "purdueScore": 63,
+          "win": false
+        },
         "tv": "Fox",
         "venue": "Suncoast Credit Union Arena"
       },
@@ -123,22 +155,30 @@
         "opponentRank": null,
         "opponentShort": "IOWA",
         "purdueRank": null,
-        "result": null,
+        "result": {
+          "oppScore": 67,
+          "purdueScore": 66,
+          "win": false
+        },
         "tv": "Peacock",
         "venue": "Mackey Arena"
       },
       {
         "city": "Ames, IA",
         "conferenceGame": false,
-        "date": "2026-12-06T05:00Z",
+        "date": "2026-12-06T01:00Z",
         "home": false,
         "id": "401909777",
         "opponent": "Iowa State Cyclones",
         "opponentRank": null,
         "opponentShort": "ISU",
         "purdueRank": null,
-        "result": null,
-        "tv": "",
+        "result": {
+          "oppScore": 69,
+          "purdueScore": 43,
+          "win": false
+        },
+        "tv": "ESPN",
         "venue": "Hilton Coliseum"
       },
       {
@@ -162,7 +202,7 @@
         "home": true,
         "id": "401906856",
         "opponent": "Tennessee Volunteers",
-        "opponentRank": null,
+        "opponentRank": 11,
         "opponentShort": "TENN",
         "purdueRank": null,
         "result": null,
@@ -204,7 +244,7 @@
         "home": true,
         "id": "401921892",
         "opponent": "USC Trojans",
-        "opponentRank": null,
+        "opponentRank": 22,
         "opponentShort": "USC",
         "purdueRank": null,
         "result": null,
@@ -232,7 +272,7 @@
         "home": false,
         "id": "401921900",
         "opponent": "Illinois Fighting Illini",
-        "opponentRank": null,
+        "opponentRank": 4,
         "opponentShort": "ILL",
         "purdueRank": null,
         "result": null,
@@ -316,7 +356,7 @@
         "home": true,
         "id": "401921942",
         "opponent": "Nebraska Cornhuskers",
-        "opponentRank": null,
+        "opponentRank": 18,
         "opponentShort": "NEB",
         "purdueRank": null,
         "result": null,
@@ -330,7 +370,7 @@
         "home": false,
         "id": "401921948",
         "opponent": "Michigan State Spartans",
-        "opponentRank": null,
+        "opponentRank": 8,
         "opponentShort": "MSU",
         "purdueRank": null,
         "result": null,
@@ -372,7 +412,7 @@
         "home": true,
         "id": "401921969",
         "opponent": "Illinois Fighting Illini",
-        "opponentRank": null,
+        "opponentRank": 4,
         "opponentShort": "ILL",
         "purdueRank": null,
         "result": null,
@@ -386,7 +426,7 @@
         "home": false,
         "id": "401921795",
         "opponent": "Indiana Hoosiers",
-        "opponentRank": null,
+        "opponentRank": 19,
         "opponentShort": "IU",
         "purdueRank": null,
         "result": null,
@@ -400,7 +440,7 @@
         "home": true,
         "id": "401921989",
         "opponent": "UCLA Bruins",
-        "opponentRank": null,
+        "opponentRank": 14,
         "opponentShort": "UCLA",
         "purdueRank": null,
         "result": null,
@@ -442,7 +482,7 @@
         "home": true,
         "id": "401921799",
         "opponent": "Indiana Hoosiers",
-        "opponentRank": null,
+        "opponentRank": 19,
         "opponentShort": "IU",
         "purdueRank": null,
         "result": null,
@@ -573,83 +613,107 @@
         "opponentRank": null,
         "opponentShort": "WASH",
         "purdueRank": null,
-        "result": null,
+        "result": {
+          "oppScore": 38,
+          "purdueScore": 26,
+          "win": false
+        },
         "tv": "Fox",
         "venue": "Ross-Ade Stadium"
       },
       {
         "city": "University Park, PA",
         "conferenceGame": false,
-        "date": "2026-10-31T04:00Z",
+        "date": "2026-10-31T20:15Z",
         "home": false,
         "id": "401858506",
         "opponent": "Penn State Nittany Lions",
         "opponentRank": null,
         "opponentShort": "PSU",
         "purdueRank": null,
-        "result": null,
-        "tv": "",
+        "result": {
+          "oppScore": 31,
+          "purdueScore": 17,
+          "win": false
+        },
+        "tv": "BTN",
         "venue": "Beaver Stadium"
       },
       {
         "city": "West Lafayette, IN",
         "conferenceGame": false,
-        "date": "2026-11-07T05:00Z",
+        "date": "2026-11-07T17:30Z",
         "home": true,
         "id": "401858515",
         "opponent": "Maryland Terrapins",
         "opponentRank": null,
         "opponentShort": "MD",
         "purdueRank": null,
-        "result": null,
-        "tv": "",
+        "result": {
+          "oppScore": 34,
+          "purdueScore": 29,
+          "win": false
+        },
+        "tv": "BTN",
         "venue": "Ross-Ade Stadium"
       },
       {
         "city": "Iowa City, IA",
         "conferenceGame": false,
-        "date": "2026-11-14T05:00Z",
+        "date": "2026-11-15T00:30Z",
         "home": false,
         "id": "401858519",
         "opponent": "Iowa Hawkeyes",
-        "opponentRank": 17,
+        "opponentRank": 15,
         "opponentShort": "IOWA",
         "purdueRank": null,
-        "result": null,
-        "tv": "",
+        "result": {
+          "oppScore": 28,
+          "purdueScore": 7,
+          "win": false
+        },
+        "tv": "NBC",
         "venue": "Kinnick Stadium"
       },
       {
         "city": "West Lafayette, IN",
         "conferenceGame": false,
-        "date": "2026-11-21T05:00Z",
+        "date": "2026-11-21T17:00Z",
         "home": true,
         "id": "401858533",
         "opponent": "Wisconsin Badgers",
         "opponentRank": null,
         "opponentShort": "WIS",
         "purdueRank": null,
-        "result": null,
-        "tv": "",
+        "result": {
+          "oppScore": 42,
+          "purdueScore": 10,
+          "win": false
+        },
+        "tv": "NBC",
         "venue": "Ross-Ade Stadium"
       },
       {
         "city": "Bloomington, IN",
         "conferenceGame": false,
-        "date": "2026-11-28T05:00Z",
+        "date": "2026-11-29T00:00Z",
         "home": false,
         "id": "401858538",
         "opponent": "Indiana Hoosiers",
-        "opponentRank": 5,
+        "opponentRank": 14,
         "opponentShort": "IU",
         "purdueRank": null,
-        "result": null,
-        "tv": "",
+        "result": {
+          "oppScore": 41,
+          "purdueScore": 14,
+          "win": false
+        },
+        "tv": "FS1",
         "venue": "Memorial Stadium (Bloomington, IN)"
       }
     ],
     "label": "2026",
     "season": 2026
   },
-  "updated": "2026-10-12"
+  "updated": "2026-12-06"
 }
