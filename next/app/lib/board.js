@@ -215,7 +215,7 @@ export function applyF1Event(board, ev) {
   if (!board?.f1 || !ev) return board;
   if (!board.f1.events.some((e) => e.id === ev.id)) return board;
   const slim = { ...ev, sessions: ev.sessions.map((s) => ({ ...s, order: s.order.map(({ pos, id }) => ({ pos, id })) })) };
-  return { ...board, f1: { ...board.f1, events: board.f1.events.map((e) => (e.id === ev.id ? slim : e)) } };
+  return { ...board, f1: { ...board.f1, events: board.f1.events.map((e) => (e.id === ev.id ? { ...slim, ...(e.gp ? { gp: e.gp } : {}) } : e)) } };
 }
 
 /** Fresh championship tables (parseStandings output) onto the snapshot's drivers and teams. */

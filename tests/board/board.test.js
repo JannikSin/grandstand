@@ -127,7 +127,9 @@ test("f1 refresh replaces the weekend in place", () => {
   const b = snapshot();
   const fresh = normF1Event(fx("f1-scoreboard.json").events[0]);
   fresh.sessions.find((s) => s.type === "Race").state = "in";
+  b.f1.events[0].gp = "Abu Dhabi Grand Prix";
   const out = applyF1Event(b, fresh);
+  assert.equal(out.f1.events[0].gp, "Abu Dhabi Grand Prix"); // the official name survives a refresh
   assert.equal(buildBoard(out, Date.parse("2026-12-06T13:30:00Z")).hero.kind, "f1");
   assert.equal(applyF1Event(b, { ...fresh, id: "other" }), b);
 });
