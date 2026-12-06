@@ -5,28 +5,28 @@
         "color": "00d2be",
         "followed": true,
         "name": "Mercedes",
-        "points": 709,
+        "points": 736,
         "pos": 1
       },
       {
         "color": "dc0000",
         "followed": true,
         "name": "Ferrari",
-        "points": 531,
+        "points": 545,
         "pos": 2
       },
       {
         "color": "00327d",
         "followed": false,
         "name": "Red Bull",
-        "points": 456,
+        "points": 485,
         "pos": 3
       },
       {
         "color": "ff8700",
         "followed": false,
         "name": "McLaren",
-        "points": 456,
+        "points": 484,
         "pos": 4
       },
       {
@@ -40,14 +40,14 @@
         "color": "fff500",
         "followed": false,
         "name": "Alpine",
-        "points": 87,
+        "points": 89,
         "pos": 6
       },
       {
         "color": "5a5a5a",
         "followed": false,
         "name": "Haas",
-        "points": 31,
+        "points": 32,
         "pos": 7
       },
       {
@@ -87,7 +87,7 @@
         "id": "5829",
         "name": "Kimi Antonelli",
         "named": true,
-        "points": 427,
+        "points": 442,
         "pos": 1,
         "team": "Mercedes"
       },
@@ -98,7 +98,7 @@
         "id": "4665",
         "name": "Max Verstappen",
         "named": true,
-        "points": 316,
+        "points": 341,
         "pos": 2,
         "team": "Red Bull"
       },
@@ -109,20 +109,9 @@
         "id": "5503",
         "name": "George Russell",
         "named": false,
-        "points": 282,
+        "points": 294,
         "pos": 3,
         "team": "Mercedes"
-      },
-      {
-        "code": "HAM",
-        "color": "dc0000",
-        "followed": true,
-        "id": "868",
-        "name": "Lewis Hamilton",
-        "named": false,
-        "points": 275,
-        "pos": 4,
-        "team": "Ferrari"
       },
       {
         "code": "NOR",
@@ -131,9 +120,20 @@
         "id": "5579",
         "name": "Lando Norris",
         "named": false,
-        "points": 274,
-        "pos": 5,
+        "points": 284,
+        "pos": 4,
         "team": "McLaren"
+      },
+      {
+        "code": "HAM",
+        "color": "dc0000",
+        "followed": true,
+        "id": "868",
+        "name": "Lewis Hamilton",
+        "named": false,
+        "points": 283,
+        "pos": 5,
+        "team": "Ferrari"
       },
       {
         "code": "LEC",
@@ -142,7 +142,7 @@
         "id": "5498",
         "name": "Charles Leclerc",
         "named": true,
-        "points": 256,
+        "points": 262,
         "pos": 6,
         "team": "Ferrari"
       },
@@ -153,7 +153,7 @@
         "id": "5752",
         "name": "Oscar Piastri",
         "named": false,
-        "points": 182,
+        "points": 200,
         "pos": 7,
         "team": "McLaren"
       },
@@ -164,7 +164,7 @@
         "id": "5790",
         "name": "Isack Hadjar",
         "named": false,
-        "points": 126,
+        "points": 130,
         "pos": 8,
         "team": "Red Bull"
       },
@@ -186,7 +186,7 @@
         "id": "5501",
         "name": "Pierre Gasly",
         "named": false,
-        "points": 52,
+        "points": 54,
         "pos": 10,
         "team": "Alpine"
       },
@@ -219,7 +219,7 @@
         "id": "5789",
         "name": "Oliver Bearman",
         "named": false,
-        "points": 23,
+        "points": 24,
         "pos": 13,
         "team": "Haas"
       },
@@ -2054,11 +2054,11 @@
                 "pos": 3
               },
               {
-                "id": "5579",
+                "id": "5503",
                 "pos": 4
               },
               {
-                "id": "5503",
+                "id": "5579",
                 "pos": 5
               },
               {
@@ -2162,22 +2162,22 @@
     "over": true,
     "season": 2026
   },
-  "generatedAt": "2026-12-06T14:53:31.773Z",
+  "generatedAt": "2026-12-06T18:46:05.288Z",
   "sources": {
     "f1": {
-      "at": "2026-12-06T14:53:31.773Z",
+      "at": "2026-12-06T18:46:05.288Z",
       "ok": true
     },
     "team:purdue-fb": {
-      "at": "2026-12-06T14:53:31.773Z",
+      "at": "2026-12-06T18:46:05.288Z",
       "ok": true
     },
     "team:purdue-mbb": {
-      "at": "2026-12-06T14:53:31.773Z",
+      "at": "2026-12-06T18:46:05.288Z",
       "ok": true
     },
     "tennis": {
-      "at": "2026-12-06T14:53:31.773Z",
+      "at": "2026-12-06T18:46:05.288Z",
       "ok": true
     }
   },

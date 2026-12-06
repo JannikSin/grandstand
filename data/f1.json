@@ -1910,24 +1910,24 @@
   "standings": {
     "constructors": [
       {
-        "points": 709,
+        "points": 734,
         "pos": 1,
         "team": "Mercedes"
       },
       {
-        "points": 531,
+        "points": 545,
         "pos": 2,
         "team": "Ferrari"
       },
       {
-        "points": 456,
+        "points": 486,
         "pos": 3,
-        "team": "Red Bull"
+        "team": "McLaren"
       },
       {
-        "points": 456,
+        "points": 485,
         "pos": 4,
-        "team": "McLaren"
+        "team": "Red Bull"
       },
       {
         "points": 116,
@@ -1935,12 +1935,12 @@
         "team": "RB F1 Team"
       },
       {
-        "points": 87,
+        "points": 89,
         "pos": 6,
         "team": "Alpine F1 Team"
       },
       {
-        "points": 31,
+        "points": 32,
         "pos": 7,
         "team": "Haas F1 Team"
       },
@@ -1963,49 +1963,49 @@
     "drivers": [
       {
         "driver": "Andrea Kimi Antonelli",
-        "points": 427,
+        "points": 442,
         "pos": 1,
         "team": "Mercedes"
       },
       {
         "driver": "Max Verstappen",
-        "points": 316,
+        "points": 341,
         "pos": 2,
         "team": "Red Bull"
       },
       {
         "driver": "George Russell",
-        "points": 282,
+        "points": 292,
         "pos": 3,
         "team": "Mercedes"
       },
       {
-        "driver": "Lewis Hamilton",
-        "points": 275,
-        "pos": 4,
-        "team": "Ferrari"
-      },
-      {
         "driver": "Lando Norris",
-        "points": 274,
-        "pos": 5,
+        "points": 286,
+        "pos": 4,
         "team": "McLaren"
       },
       {
+        "driver": "Lewis Hamilton",
+        "points": 283,
+        "pos": 5,
+        "team": "Ferrari"
+      },
+      {
         "driver": "Charles Leclerc",
-        "points": 256,
+        "points": 262,
         "pos": 6,
         "team": "Ferrari"
       },
       {
         "driver": "Oscar Piastri",
-        "points": 182,
+        "points": 200,
         "pos": 7,
         "team": "McLaren"
       },
       {
         "driver": "Isack Hadjar",
-        "points": 126,
+        "points": 130,
         "pos": 8,
         "team": "Red Bull"
       },
@@ -2017,7 +2017,7 @@
       },
       {
         "driver": "Pierre Gasly",
-        "points": 52,
+        "points": 54,
         "pos": 10,
         "team": "Alpine F1 Team"
       }
