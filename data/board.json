@@ -2162,22 +2162,22 @@
     "over": true,
     "season": 2026
   },
-  "generatedAt": "2026-12-06T18:46:05.288Z",
+  "generatedAt": "2026-12-07T23:51:47.730Z",
   "sources": {
     "f1": {
-      "at": "2026-12-06T18:46:05.288Z",
+      "at": "2026-12-07T23:51:47.730Z",
       "ok": true
     },
     "team:purdue-fb": {
-      "at": "2026-12-06T18:46:05.288Z",
+      "at": "2026-12-07T23:51:47.730Z",
       "ok": true
     },
     "team:purdue-mbb": {
-      "at": "2026-12-06T18:46:05.288Z",
+      "at": "2026-12-07T23:51:47.730Z",
       "ok": true
     },
     "tennis": {
-      "at": "2026-12-06T18:46:05.288Z",
+      "at": "2026-12-07T23:51:47.730Z",
       "ok": true
     }
   },
@@ -2447,7 +2447,7 @@
           "opp": {
             "abbr": "TENN",
             "name": "Tennessee",
-            "rank": 11
+            "rank": 17
           },
           "period": 0,
           "state": "pre",
@@ -2562,7 +2562,7 @@
           "opp": {
             "abbr": "ILL",
             "name": "Illinois",
-            "rank": 4
+            "rank": 2
           },
           "period": 0,
           "state": "pre",
@@ -2700,7 +2700,7 @@
           "opp": {
             "abbr": "NEB",
             "name": "Nebraska",
-            "rank": 18
+            "rank": 24
           },
           "period": 0,
           "state": "pre",
@@ -2723,7 +2723,7 @@
           "opp": {
             "abbr": "MSU",
             "name": "Michigan St",
-            "rank": 8
+            "rank": 4
           },
           "period": 0,
           "state": "pre",
@@ -2792,7 +2792,7 @@
           "opp": {
             "abbr": "ILL",
             "name": "Illinois",
-            "rank": 4
+            "rank": 2
           },
           "period": 0,
           "state": "pre",
@@ -2815,7 +2815,7 @@
           "opp": {
             "abbr": "IU",
             "name": "Indiana",
-            "rank": 19
+            "rank": 15
           },
           "period": 0,
           "state": "pre",
@@ -2838,7 +2838,7 @@
           "opp": {
             "abbr": "UCLA",
             "name": "UCLA",
-            "rank": 14
+            "rank": 12
           },
           "period": 0,
           "state": "pre",
@@ -2907,7 +2907,7 @@
           "opp": {
             "abbr": "IU",
             "name": "Indiana",
-            "rank": 19
+            "rank": 15
           },
           "period": 0,
           "state": "pre",
@@ -5796,19 +5796,30 @@
         "short": "Medvedev"
       }
     ],
-    "rankingsAsOf": "2026-11-26T08:00Z",
+    "rankingsAsOf": "2026-12-03T08:00Z",
     "tour": "atp",
     "tournaments": [
       {
         "champion": null,
-        "end": "2026-12-14T04:59Z",
+        "end": "2026-12-11T04:59Z",
         "followed": [],
         "id": "865-2026",
         "major": false,
-        "name": "Next Gen ATP Finals presented by PIF",
+        "name": "Next Gen ATP Finals",
         "phase": "pre",
         "short": "Next Gen ATP Finals",
-        "start": "2026-12-08T05:00Z"
+        "start": "2026-12-09T05:00Z"
+      },
+      {
+        "champion": null,
+        "end": "2027-01-12T04:59Z",
+        "followed": [],
+        "id": "970-2027",
+        "major": false,
+        "name": "Brisbane International presented by ANZ",
+        "phase": "pre",
+        "short": "Brisbane International",
+        "start": "2027-01-01T05:00Z"
       },
       {
         "champion": null,
@@ -5819,17 +5830,6 @@
         "name": "ASB Classic",
         "phase": "pre",
         "short": "ASB Classic",
-        "start": "2027-01-02T05:00Z"
-      },
-      {
-        "champion": null,
-        "end": "2027-01-11T04:59Z",
-        "followed": [],
-        "id": "970-2027",
-        "major": false,
-        "name": "Brisbane International presented by ANZ",
-        "phase": "pre",
-        "short": "Brisbane International",
         "start": "2027-01-02T05:00Z"
       },
       {

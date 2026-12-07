@@ -1879,7 +1879,57 @@
       "lon": 54.6031,
       "name": "Abu Dhabi Grand Prix",
       "raceTime": "2026-12-06T13:00:00Z",
-      "results": null,
+      "results": {
+        "podium": [
+          {
+            "driver": "Max Verstappen",
+            "pos": 1,
+            "team": "Red Bull"
+          },
+          {
+            "driver": "Oscar Piastri",
+            "pos": 2,
+            "team": "McLaren"
+          },
+          {
+            "driver": "Andrea Kimi Antonelli",
+            "pos": 3,
+            "team": "Mercedes"
+          }
+        ],
+        "watched": [
+          {
+            "driver": "Max Verstappen",
+            "pos": 1,
+            "status": "Finished",
+            "team": "Red Bull"
+          },
+          {
+            "driver": "Andrea Kimi Antonelli",
+            "pos": 3,
+            "status": "Finished",
+            "team": "Mercedes"
+          },
+          {
+            "driver": "George Russell",
+            "pos": 4,
+            "status": "Finished",
+            "team": "Mercedes"
+          },
+          {
+            "driver": "Lewis Hamilton",
+            "pos": 6,
+            "status": "Finished",
+            "team": "Ferrari"
+          },
+          {
+            "driver": "Charles Leclerc",
+            "pos": 7,
+            "status": "Finished",
+            "team": "Ferrari"
+          }
+        ]
+      },
       "round": 23,
       "sessions": [
         {
@@ -1910,7 +1960,7 @@
   "standings": {
     "constructors": [
       {
-        "points": 734,
+        "points": 736,
         "pos": 1,
         "team": "Mercedes"
       },
@@ -1920,14 +1970,14 @@
         "team": "Ferrari"
       },
       {
-        "points": 486,
+        "points": 485,
         "pos": 3,
-        "team": "McLaren"
+        "team": "Red Bull"
       },
       {
-        "points": 485,
+        "points": 484,
         "pos": 4,
-        "team": "Red Bull"
+        "team": "McLaren"
       },
       {
         "points": 116,
@@ -1975,13 +2025,13 @@
       },
       {
         "driver": "George Russell",
-        "points": 292,
+        "points": 294,
         "pos": 3,
         "team": "Mercedes"
       },
       {
         "driver": "Lando Norris",
-        "points": 286,
+        "points": 284,
         "pos": 4,
         "team": "McLaren"
       },
@@ -2023,5 +2073,5 @@
       }
     ]
   },
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
 }
