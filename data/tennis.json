@@ -1589,7 +1589,7 @@
       "city": "TBC",
       "country": "TBC",
       "end": "2026-12-13",
-      "espnId": null,
+      "espnId": "865",
       "favorites": {},
       "id": "next-gen-finals",
       "indoor": true,
@@ -1605,5 +1605,5 @@
     }
   ],
   "season": 2026,
-  "updated": "2026-10-12"
+  "updated": "2026-12-10"
 }

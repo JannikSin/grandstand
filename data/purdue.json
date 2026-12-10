@@ -191,7 +191,11 @@
         "opponentRank": null,
         "opponentShort": "WIS",
         "purdueRank": null,
-        "result": null,
+        "result": {
+          "oppScore": 62,
+          "purdueScore": 65,
+          "win": true
+        },
         "tv": "Peacock",
         "venue": "Kohl Center"
       },
@@ -715,5 +719,5 @@
     "label": "2026",
     "season": 2026
   },
-  "updated": "2026-12-08"
+  "updated": "2026-12-10"
 }
