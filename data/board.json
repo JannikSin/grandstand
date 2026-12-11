@@ -2155,29 +2155,216 @@
       "5911": "Nikola Tsolov"
     },
     "nextSeason": {
-      "events": [],
-      "published": false,
+      "events": [
+        {
+          "circuit": "Bahrain International Circuit",
+          "city": "Sakhir",
+          "country": "Bahrain",
+          "end": "2027-03-14T15:00Z",
+          "id": "600063500",
+          "name": "Gulf Air Bahrain Grand Prix",
+          "sessions": [
+            {
+              "date": "2027-03-12T11:30Z",
+              "id": "401940412",
+              "label": "Practice 1",
+              "order": [],
+              "state": "pre",
+              "tbd": false,
+              "tv": "Apple TV",
+              "type": "FP1"
+            },
+            {
+              "date": "2027-03-12T15:30Z",
+              "id": "401940413",
+              "label": "Sprint qualifying",
+              "order": [],
+              "state": "pre",
+              "tbd": false,
+              "tv": "Apple TV",
+              "type": "SS"
+            },
+            {
+              "date": "2027-03-13T12:00Z",
+              "id": "401940414",
+              "label": "Sprint",
+              "order": [],
+              "state": "pre",
+              "tbd": false,
+              "tv": "Apple TV",
+              "type": "SR"
+            },
+            {
+              "date": "2027-03-13T16:00Z",
+              "id": "401940415",
+              "label": "Qualifying",
+              "order": [],
+              "state": "pre",
+              "tbd": false,
+              "tv": "Apple TV",
+              "type": "Qual"
+            },
+            {
+              "date": "2027-03-14T15:00Z",
+              "id": "401940516",
+              "label": "Race",
+              "order": [],
+              "state": "pre",
+              "tbd": false,
+              "tv": "Apple TV",
+              "type": "Race"
+            }
+          ],
+          "short": "Gulf Air Bahrain Grand Prix",
+          "start": "2027-03-12T11:30Z"
+        },
+        {
+          "circuit": "Jeddah Street Circuit",
+          "city": "Jeddah",
+          "country": "Saudi Arabia",
+          "end": "2027-03-21T18:00Z",
+          "id": "600063501",
+          "name": "STC Saudi Arabian Grand Prix",
+          "sessions": [
+            {
+              "date": "2027-03-19T13:30Z",
+              "id": "401940517",
+              "label": "Practice 1",
+              "order": [],
+              "state": "pre",
+              "tbd": false,
+              "tv": "Apple TV",
+              "type": "FP1"
+            },
+            {
+              "date": "2027-03-19T17:00Z",
+              "id": "401940518",
+              "label": "Practice 2",
+              "order": [],
+              "state": "pre",
+              "tbd": false,
+              "tv": "Apple TV",
+              "type": "FP2"
+            },
+            {
+              "date": "2027-03-20T13:30Z",
+              "id": "401940519",
+              "label": "Practice 3",
+              "order": [],
+              "state": "pre",
+              "tbd": false,
+              "tv": "Apple TV",
+              "type": "FP3"
+            },
+            {
+              "date": "2027-03-20T17:00Z",
+              "id": "401940520",
+              "label": "Qualifying",
+              "order": [],
+              "state": "pre",
+              "tbd": false,
+              "tv": "Apple TV",
+              "type": "Qual"
+            },
+            {
+              "date": "2027-03-21T18:00Z",
+              "id": "401940521",
+              "label": "Race",
+              "order": [],
+              "state": "pre",
+              "tbd": false,
+              "tv": "Apple TV",
+              "type": "Race"
+            }
+          ],
+          "short": "STC Saudi Arabian Grand Prix",
+          "start": "2027-03-19T13:30Z"
+        },
+        {
+          "circuit": "Melbourne Grand Prix Circuit",
+          "city": "Melbourne",
+          "country": "Australia",
+          "end": "2027-04-04T05:00Z",
+          "id": "600063502",
+          "name": "Moët & Chandon Australian Grand Prix",
+          "sessions": [
+            {
+              "date": "2027-04-02T01:30Z",
+              "id": "401940522",
+              "label": "Practice 1",
+              "order": [],
+              "state": "pre",
+              "tbd": false,
+              "tv": "Apple TV",
+              "type": "FP1"
+            },
+            {
+              "date": "2027-04-02T05:30Z",
+              "id": "401940523",
+              "label": "Sprint qualifying",
+              "order": [],
+              "state": "pre",
+              "tbd": false,
+              "tv": "Apple TV",
+              "type": "SS"
+            },
+            {
+              "date": "2027-04-03T01:00Z",
+              "id": "401940524",
+              "label": "Sprint",
+              "order": [],
+              "state": "pre",
+              "tbd": false,
+              "tv": "Apple TV",
+              "type": "SR"
+            },
+            {
+              "date": "2027-04-03T05:00Z",
+              "id": "401940525",
+              "label": "Qualifying",
+              "order": [],
+              "state": "pre",
+              "tbd": false,
+              "tv": "Apple TV",
+              "type": "Qual"
+            },
+            {
+              "date": "2027-04-04T05:00Z",
+              "id": "401940526",
+              "label": "Race",
+              "order": [],
+              "state": "pre",
+              "tbd": false,
+              "tv": "Apple TV",
+              "type": "Race"
+            }
+          ],
+          "short": "Moët & Chandon Australian Grand Prix",
+          "start": "2027-04-02T01:30Z"
+        }
+      ],
+      "published": true,
       "year": 2027
     },
     "over": true,
     "season": 2026
   },
-  "generatedAt": "2026-12-10T00:57:18.559Z",
+  "generatedAt": "2026-12-11T03:34:54.511Z",
   "sources": {
     "f1": {
-      "at": "2026-12-10T00:57:18.559Z",
+      "at": "2026-12-11T03:34:54.511Z",
       "ok": true
     },
     "team:purdue-fb": {
-      "at": "2026-12-10T00:57:18.559Z",
+      "at": "2026-12-11T03:34:54.511Z",
       "ok": true
     },
     "team:purdue-mbb": {
-      "at": "2026-12-10T00:57:18.559Z",
+      "at": "2026-12-11T03:34:54.511Z",
       "ok": true
     },
     "tennis": {
-      "at": "2026-12-10T00:57:18.559Z",
+      "at": "2026-12-11T03:34:54.511Z",
       "ok": true
     }
   },
@@ -2931,7 +3118,7 @@
       "record": "5-6",
       "schedulePending": false,
       "season": "2026-27",
-      "standing": "7th in Big Ten",
+      "standing": "6th in Big Ten",
       "teamId": "2509"
     },
     {
