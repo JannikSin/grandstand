@@ -209,7 +209,11 @@
         "opponentRank": 17,
         "opponentShort": "TENN",
         "purdueRank": null,
-        "result": null,
+        "result": {
+          "oppScore": 63,
+          "purdueScore": 90,
+          "win": true
+        },
         "tv": "Fox",
         "venue": "Mackey Arena"
       },
@@ -719,5 +723,5 @@
     "label": "2026",
     "season": 2026
   },
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 }
