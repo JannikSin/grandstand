@@ -2349,22 +2349,22 @@
     "over": true,
     "season": 2026
   },
-  "generatedAt": "2026-12-14T01:57:57.332Z",
+  "generatedAt": "2026-12-15T07:43:49.859Z",
   "sources": {
     "f1": {
-      "at": "2026-12-14T01:57:57.332Z",
+      "at": "2026-12-15T07:43:49.859Z",
       "ok": true
     },
     "team:purdue-fb": {
-      "at": "2026-12-14T01:57:57.332Z",
+      "at": "2026-12-15T07:43:49.859Z",
       "ok": true
     },
     "team:purdue-mbb": {
-      "at": "2026-12-14T01:57:57.332Z",
+      "at": "2026-12-15T07:43:49.859Z",
       "ok": true
     },
     "tennis": {
-      "at": "2026-12-14T01:57:57.332Z",
+      "at": "2026-12-15T07:43:49.859Z",
       "ok": true
     }
   },
@@ -2703,7 +2703,7 @@
           "opp": {
             "abbr": "USC",
             "name": "USC",
-            "rank": 22
+            "rank": 15
           },
           "period": 0,
           "state": "pre",
@@ -2749,7 +2749,7 @@
           "opp": {
             "abbr": "ILL",
             "name": "Illinois",
-            "rank": 2
+            "rank": 1
           },
           "period": 0,
           "state": "pre",
@@ -2887,7 +2887,7 @@
           "opp": {
             "abbr": "NEB",
             "name": "Nebraska",
-            "rank": 24
+            "rank": 21
           },
           "period": 0,
           "state": "pre",
@@ -2979,7 +2979,7 @@
           "opp": {
             "abbr": "ILL",
             "name": "Illinois",
-            "rank": 2
+            "rank": 1
           },
           "period": 0,
           "state": "pre",
@@ -3002,7 +3002,7 @@
           "opp": {
             "abbr": "IU",
             "name": "Indiana",
-            "rank": 15
+            "rank": 13
           },
           "period": 0,
           "state": "pre",
@@ -3025,7 +3025,7 @@
           "opp": {
             "abbr": "UCLA",
             "name": "UCLA",
-            "rank": 12
+            "rank": 9
           },
           "period": 0,
           "state": "pre",
@@ -3094,7 +3094,7 @@
           "opp": {
             "abbr": "IU",
             "name": "Indiana",
-            "rank": 15
+            "rank": 13
           },
           "period": 0,
           "state": "pre",
@@ -5983,7 +5983,7 @@
         "short": "Medvedev"
       }
     ],
-    "rankingsAsOf": "2026-12-03T08:00Z",
+    "rankingsAsOf": "2026-12-10T08:00Z",
     "tour": "atp",
     "tournaments": [
       {
@@ -5993,7 +5993,7 @@
         "id": "865-2026",
         "major": false,
         "name": "Next Gen ATP Finals",
-        "phase": "in",
+        "phase": "post",
         "short": "Next Gen ATP Finals",
         "start": "2026-12-09T05:00Z"
       },
@@ -6006,29 +6006,7 @@
         "name": "Brisbane International presented by ANZ",
         "phase": "pre",
         "short": "Brisbane International",
-        "start": "2027-01-02T05:00Z"
-      },
-      {
-        "champion": null,
-        "end": "2027-01-11T04:59Z",
-        "followed": [],
-        "id": "971-2027",
-        "major": false,
-        "name": "Bank of China Hong Kong Tennis Open",
-        "phase": "pre",
-        "short": "Bank of China Hong Kong Tennis Open",
-        "start": "2027-01-02T05:00Z"
-      },
-      {
-        "champion": null,
-        "end": "2027-01-17T04:59Z",
-        "followed": [],
-        "id": "611-2027",
-        "major": false,
-        "name": "Adelaide International",
-        "phase": "pre",
-        "short": "Adelaide International",
-        "start": "2027-01-09T05:00Z"
+        "start": "2027-01-03T05:00Z"
       },
       {
         "champion": null,
@@ -6039,7 +6017,18 @@
         "name": "ASB Classic",
         "phase": "pre",
         "short": "ASB Classic",
-        "start": "2027-01-09T05:00Z"
+        "start": "2027-01-04T05:00Z"
+      },
+      {
+        "champion": null,
+        "end": "2027-01-11T04:59Z",
+        "followed": [],
+        "id": "971-2027",
+        "major": false,
+        "name": "Bank of China Hong Kong Tennis Open",
+        "phase": "pre",
+        "short": "Bank of China Hong Kong Tennis Open",
+        "start": "2027-01-04T05:00Z"
       },
       {
         "champion": null,
@@ -6051,6 +6040,17 @@
         "phase": "pre",
         "short": "Australian Open",
         "start": "2027-01-10T05:00Z"
+      },
+      {
+        "champion": null,
+        "end": "2027-01-17T04:59Z",
+        "followed": [],
+        "id": "611-2027",
+        "major": false,
+        "name": "Adelaide International",
+        "phase": "pre",
+        "short": "Adelaide International",
+        "start": "2027-01-11T05:00Z"
       },
       {
         "champion": null,
