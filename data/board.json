@@ -2349,22 +2349,22 @@
     "over": true,
     "season": 2026
   },
-  "generatedAt": "2026-12-15T07:43:49.859Z",
+  "generatedAt": "2026-12-16T04:46:46.889Z",
   "sources": {
     "f1": {
-      "at": "2026-12-15T07:43:49.859Z",
+      "at": "2026-12-16T04:46:46.889Z",
       "ok": true
     },
     "team:purdue-fb": {
-      "at": "2026-12-15T07:43:49.859Z",
+      "at": "2026-12-16T04:46:46.889Z",
       "ok": true
     },
     "team:purdue-mbb": {
-      "at": "2026-12-15T07:43:49.859Z",
+      "at": "2026-12-16T04:46:46.889Z",
       "ok": true
     },
     "tennis": {
-      "at": "2026-12-15T07:43:49.859Z",
+      "at": "2026-12-16T04:46:46.889Z",
       "ok": true
     }
   },
@@ -6061,7 +6061,7 @@
         "name": "Open Occitanie",
         "phase": "pre",
         "short": "Open Occitanie",
-        "start": "2027-01-30T05:00Z"
+        "start": "2027-02-01T05:00Z"
       },
       {
         "champion": null,
