@@ -787,7 +787,7 @@
         "start": "2026-06-05T11:30Z"
       },
       {
-        "circuit": "Circuit de Catalunya",
+        "circuit": "Circuit De Catalunya",
         "city": "Barcelona",
         "country": "Spain",
         "end": "2026-06-14T13:00Z",
@@ -2349,22 +2349,22 @@
     "over": true,
     "season": 2026
   },
-  "generatedAt": "2026-12-18T16:19:07.305Z",
+  "generatedAt": "2026-12-19T15:29:19.459Z",
   "sources": {
     "f1": {
-      "at": "2026-12-18T16:19:07.305Z",
+      "at": "2026-12-19T15:29:19.459Z",
       "ok": true
     },
     "team:purdue-fb": {
-      "at": "2026-12-18T16:19:07.305Z",
+      "at": "2026-12-19T15:29:19.459Z",
       "ok": true
     },
     "team:purdue-mbb": {
-      "at": "2026-12-18T16:19:07.305Z",
+      "at": "2026-12-19T15:29:19.459Z",
       "ok": true
     },
     "tennis": {
-      "at": "2026-12-18T16:19:07.305Z",
+      "at": "2026-12-19T15:29:19.459Z",
       "ok": true
     }
   },
@@ -6032,17 +6032,6 @@
       },
       {
         "champion": null,
-        "end": "2027-02-01T04:59Z",
-        "followed": [],
-        "id": "154-2027",
-        "major": true,
-        "name": "Australian Open",
-        "phase": "pre",
-        "short": "Australian Open",
-        "start": "2027-01-10T05:00Z"
-      },
-      {
-        "champion": null,
         "end": "2027-01-17T04:59Z",
         "followed": [],
         "id": "611-2027",
@@ -6051,6 +6040,17 @@
         "phase": "pre",
         "short": "Adelaide International",
         "start": "2027-01-11T05:00Z"
+      },
+      {
+        "champion": null,
+        "end": "2027-02-01T04:59Z",
+        "followed": [],
+        "id": "154-2027",
+        "major": true,
+        "name": "Australian Open",
+        "phase": "pre",
+        "short": "Australian Open",
+        "start": "2027-01-17T05:00Z"
       },
       {
         "champion": null,
