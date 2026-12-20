@@ -2349,22 +2349,22 @@
     "over": true,
     "season": 2026
   },
-  "generatedAt": "2026-12-19T15:29:19.459Z",
+  "generatedAt": "2026-12-20T15:42:37.716Z",
   "sources": {
     "f1": {
-      "at": "2026-12-19T15:29:19.459Z",
+      "at": "2026-12-20T15:42:37.716Z",
       "ok": true
     },
     "team:purdue-fb": {
-      "at": "2026-12-19T15:29:19.459Z",
+      "at": "2026-12-20T15:42:37.716Z",
       "ok": true
     },
     "team:purdue-mbb": {
-      "at": "2026-12-19T15:29:19.459Z",
+      "at": "2026-12-20T15:42:37.716Z",
       "ok": true
     },
     "tennis": {
-      "at": "2026-12-19T15:29:19.459Z",
+      "at": "2026-12-20T15:42:37.716Z",
       "ok": true
     }
   },
@@ -2651,7 +2651,7 @@
           "city": "Indianapolis, IN",
           "clock": "",
           "date": "2026-12-19T22:30Z",
-          "detail": "12/19 - 5:30 PM EST",
+          "detail": "Final",
           "id": "401909768",
           "note": "Indy Classic",
           "opp": {
@@ -2660,15 +2660,15 @@
             "rank": null
           },
           "period": 0,
-          "state": "pre",
+          "state": "post",
           "tbd": false,
-          "them": null,
+          "them": 70,
           "tv": "FS1",
-          "us": null,
+          "us": 77,
           "usRank": null,
           "venue": "Gainbridge Fieldhouse",
           "where": "neutral",
-          "win": null
+          "win": true
         },
         {
           "city": "West Lafayette, IN",
@@ -3115,7 +3115,7 @@
       "name": "Purdue",
       "phase": "live",
       "rank": null,
-      "record": "6-6",
+      "record": "7-6",
       "schedulePending": false,
       "season": "2026-27",
       "standing": "6th in Big Ten",

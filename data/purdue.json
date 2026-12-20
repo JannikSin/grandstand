@@ -227,7 +227,11 @@
         "opponentRank": null,
         "opponentShort": "COLO",
         "purdueRank": null,
-        "result": null,
+        "result": {
+          "oppScore": 70,
+          "purdueScore": 77,
+          "win": true
+        },
         "tv": "FS1",
         "venue": "Gainbridge Fieldhouse"
       },
@@ -723,5 +727,5 @@
     "label": "2026",
     "season": 2026
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }
