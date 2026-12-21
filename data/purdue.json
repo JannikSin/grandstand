@@ -368,7 +368,7 @@
         "home": true,
         "id": "401921942",
         "opponent": "Nebraska Cornhuskers",
-        "opponentRank": 21,
+        "opponentRank": 20,
         "opponentShort": "NEB",
         "purdueRank": null,
         "result": null,
@@ -382,7 +382,7 @@
         "home": false,
         "id": "401921948",
         "opponent": "Michigan State Spartans",
-        "opponentRank": 4,
+        "opponentRank": 5,
         "opponentShort": "MSU",
         "purdueRank": null,
         "result": null,
@@ -452,7 +452,7 @@
         "home": true,
         "id": "401921989",
         "opponent": "UCLA Bruins",
-        "opponentRank": 9,
+        "opponentRank": 10,
         "opponentShort": "UCLA",
         "purdueRank": null,
         "result": null,
@@ -727,5 +727,5 @@
     "label": "2026",
     "season": 2026
   },
-  "updated": "2026-12-20"
+  "updated": "2026-12-21"
 }

@@ -2349,22 +2349,22 @@
     "over": true,
     "season": 2026
   },
-  "generatedAt": "2026-12-20T15:42:37.716Z",
+  "generatedAt": "2026-12-21T19:50:57.731Z",
   "sources": {
     "f1": {
-      "at": "2026-12-20T15:42:37.716Z",
+      "at": "2026-12-21T19:50:57.731Z",
       "ok": true
     },
     "team:purdue-fb": {
-      "at": "2026-12-20T15:42:37.716Z",
+      "at": "2026-12-21T19:50:57.731Z",
       "ok": true
     },
     "team:purdue-mbb": {
-      "at": "2026-12-20T15:42:37.716Z",
+      "at": "2026-12-21T19:50:57.731Z",
       "ok": true
     },
     "tennis": {
-      "at": "2026-12-20T15:42:37.716Z",
+      "at": "2026-12-21T19:50:57.731Z",
       "ok": true
     }
   },
@@ -2887,7 +2887,7 @@
           "opp": {
             "abbr": "NEB",
             "name": "Nebraska",
-            "rank": 21
+            "rank": 20
           },
           "period": 0,
           "state": "pre",
@@ -2910,7 +2910,7 @@
           "opp": {
             "abbr": "MSU",
             "name": "Michigan St",
-            "rank": 4
+            "rank": 5
           },
           "period": 0,
           "state": "pre",
@@ -3025,7 +3025,7 @@
           "opp": {
             "abbr": "UCLA",
             "name": "UCLA",
-            "rank": 9
+            "rank": 10
           },
           "period": 0,
           "state": "pre",
@@ -5983,7 +5983,7 @@
         "short": "Medvedev"
       }
     ],
-    "rankingsAsOf": "2026-12-10T08:00Z",
+    "rankingsAsOf": "2026-12-17T08:00Z",
     "tour": "atp",
     "tournaments": [
       {
