@@ -2349,22 +2349,22 @@
     "over": true,
     "season": 2026
   },
-  "generatedAt": "2026-12-21T19:50:57.731Z",
+  "generatedAt": "2026-12-22T17:35:30.571Z",
   "sources": {
     "f1": {
-      "at": "2026-12-21T19:50:57.731Z",
+      "at": "2026-12-22T17:35:30.571Z",
       "ok": true
     },
     "team:purdue-fb": {
-      "at": "2026-12-21T19:50:57.731Z",
+      "at": "2026-12-22T17:35:30.571Z",
       "ok": true
     },
     "team:purdue-mbb": {
-      "at": "2026-12-21T19:50:57.731Z",
+      "at": "2026-12-22T17:35:30.571Z",
       "ok": true
     },
     "tennis": {
-      "at": "2026-12-21T19:50:57.731Z",
+      "at": "2026-12-22T17:35:30.571Z",
       "ok": true
     }
   },
@@ -2674,7 +2674,7 @@
           "city": "West Lafayette, IN",
           "clock": "",
           "date": "2026-12-21T23:00Z",
-          "detail": "12/21 - 6:00 PM EST",
+          "detail": "Final",
           "id": "401920347",
           "note": "",
           "opp": {
@@ -2683,15 +2683,15 @@
             "rank": null
           },
           "period": 0,
-          "state": "pre",
+          "state": "post",
           "tbd": false,
-          "them": null,
+          "them": 70,
           "tv": "BTN",
-          "us": null,
+          "us": 108,
           "usRank": null,
           "venue": "Mackey Arena",
           "where": "home",
-          "win": null
+          "win": true
         },
         {
           "city": "West Lafayette, IN",
@@ -3115,7 +3115,7 @@
       "name": "Purdue",
       "phase": "live",
       "rank": null,
-      "record": "7-6",
+      "record": "8-6",
       "schedulePending": false,
       "season": "2026-27",
       "standing": "6th in Big Ten",

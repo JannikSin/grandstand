@@ -245,7 +245,11 @@
         "opponentRank": null,
         "opponentShort": "CBU",
         "purdueRank": null,
-        "result": null,
+        "result": {
+          "oppScore": 70,
+          "purdueScore": 108,
+          "win": true
+        },
         "tv": "BTN",
         "venue": "Mackey Arena"
       },
@@ -727,5 +731,5 @@
     "label": "2026",
     "season": 2026
   },
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
 }
