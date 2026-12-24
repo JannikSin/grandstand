@@ -2349,22 +2349,22 @@
     "over": true,
     "season": 2026
   },
-  "generatedAt": "2026-12-23T17:24:31.704Z",
+  "generatedAt": "2026-12-24T17:18:47.522Z",
   "sources": {
     "f1": {
-      "at": "2026-12-23T17:24:31.704Z",
+      "at": "2026-12-24T17:18:47.522Z",
       "ok": true
     },
     "team:purdue-fb": {
-      "at": "2026-12-23T17:24:31.704Z",
+      "at": "2026-12-24T17:18:47.522Z",
       "ok": true
     },
     "team:purdue-mbb": {
-      "at": "2026-12-23T17:24:31.704Z",
+      "at": "2026-12-24T17:18:47.522Z",
       "ok": true
     },
     "tennis": {
-      "at": "2026-12-23T17:24:31.704Z",
+      "at": "2026-12-24T17:18:47.522Z",
       "ok": true
     }
   },
@@ -5986,17 +5986,6 @@
     "rankingsAsOf": "2026-12-17T08:00Z",
     "tour": "atp",
     "tournaments": [
-      {
-        "champion": null,
-        "end": "2026-12-14T04:59Z",
-        "followed": [],
-        "id": "865-2026",
-        "major": false,
-        "name": "Next Gen ATP Finals",
-        "phase": "post",
-        "short": "Next Gen ATP Finals",
-        "start": "2026-12-09T05:00Z"
-      },
       {
         "champion": null,
         "end": "2027-01-11T04:59Z",
