@@ -2349,22 +2349,22 @@
     "over": true,
     "season": 2026
   },
-  "generatedAt": "2026-12-27T16:59:07.237Z",
+  "generatedAt": "2026-12-28T20:51:39.816Z",
   "sources": {
     "f1": {
-      "at": "2026-12-27T16:59:07.237Z",
+      "at": "2026-12-28T20:51:39.816Z",
       "ok": true
     },
     "team:purdue-fb": {
-      "at": "2026-12-27T16:59:07.237Z",
+      "at": "2026-12-28T20:51:39.816Z",
       "ok": true
     },
     "team:purdue-mbb": {
-      "at": "2026-12-27T16:59:07.237Z",
+      "at": "2026-12-28T20:51:39.816Z",
       "ok": true
     },
     "tennis": {
-      "at": "2026-12-27T16:59:07.237Z",
+      "at": "2026-12-28T20:51:39.816Z",
       "ok": true
     }
   },
@@ -5983,7 +5983,7 @@
         "short": "Medvedev"
       }
     ],
-    "rankingsAsOf": "2026-12-17T08:00Z",
+    "rankingsAsOf": "2026-12-24T08:00Z",
     "tour": "atp",
     "tournaments": [
       {
