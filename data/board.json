@@ -2349,22 +2349,22 @@
     "over": true,
     "season": 2026
   },
-  "generatedAt": "2026-12-30T22:10:10.721Z",
+  "generatedAt": "2026-12-31T17:56:08.171Z",
   "sources": {
     "f1": {
-      "at": "2026-12-30T22:10:10.721Z",
+      "at": "2026-12-31T17:56:08.171Z",
       "ok": true
     },
     "team:purdue-fb": {
-      "at": "2026-12-30T22:10:10.721Z",
+      "at": "2026-12-31T17:56:08.171Z",
       "ok": true
     },
     "team:purdue-mbb": {
-      "at": "2026-12-30T22:10:10.721Z",
+      "at": "2026-12-31T17:56:08.171Z",
       "ok": true
     },
     "tennis": {
-      "at": "2026-12-30T22:10:10.721Z",
+      "at": "2026-12-31T17:56:08.171Z",
       "ok": true
     }
   },
@@ -2697,7 +2697,7 @@
           "city": "West Lafayette, IN",
           "clock": "",
           "date": "2026-12-30T23:00Z",
-          "detail": "12/30 - 6:00 PM EST",
+          "detail": "Final",
           "id": "401921892",
           "note": "",
           "opp": {
@@ -2706,15 +2706,15 @@
             "rank": 15
           },
           "period": 0,
-          "state": "pre",
+          "state": "post",
           "tbd": false,
-          "them": null,
+          "them": 76,
           "tv": "BTN",
-          "us": null,
+          "us": 81,
           "usRank": null,
           "venue": "Mackey Arena",
           "where": "home",
-          "win": null
+          "win": true
         },
         {
           "city": "West Lafayette, IN",
@@ -3115,10 +3115,10 @@
       "name": "Purdue",
       "phase": "live",
       "rank": null,
-      "record": "8-6",
+      "record": "9-6",
       "schedulePending": false,
       "season": "2026-27",
-      "standing": "6th in Big Ten",
+      "standing": "5th in Big Ten",
       "teamId": "2509"
     },
     {
@@ -5993,9 +5993,9 @@
         "id": "970-2027",
         "major": false,
         "name": "Brisbane International presented by ANZ",
-        "phase": "pre",
+        "phase": "in",
         "short": "Brisbane International",
-        "start": "2027-01-03T05:00Z"
+        "start": "2026-12-31T05:00Z"
       },
       {
         "champion": null,
@@ -6072,6 +6072,17 @@
         "name": "ABN Amro Open",
         "phase": "pre",
         "short": "ABN Amro Open",
+        "start": "2027-02-06T05:00Z"
+      },
+      {
+        "champion": null,
+        "end": "2027-02-15T04:59Z",
+        "followed": [],
+        "id": "299-2027",
+        "major": false,
+        "name": "IEB+ Argentina Open",
+        "phase": "pre",
+        "short": "IEB+ Argentina Open",
         "start": "2027-02-06T05:00Z"
       }
     ]
