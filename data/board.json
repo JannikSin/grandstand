@@ -358,2013 +358,685 @@
     ],
     "events": [
       {
-        "circuit": "Melbourne Grand Prix Circuit",
-        "city": "Melbourne",
-        "country": "Australia",
-        "end": "2026-03-08T04:00Z",
-        "gp": "Australian Grand Prix",
-        "id": "600057427",
-        "name": "Qatar Airways Australian Grand Prix",
+        "circuit": "Bahrain International Circuit",
+        "city": "Sakhir",
+        "country": "Bahrain",
+        "end": "2027-03-14T15:00Z",
+        "id": "600063500",
+        "name": "Gulf Air Bahrain Grand Prix",
         "sessions": [
           {
-            "date": "2026-03-08T04:00Z",
-            "id": "401839032",
-            "label": "Race",
-            "order": [
-              {
-                "id": "5503",
-                "pos": 1
-              },
-              {
-                "id": "5829",
-                "pos": 2
-              },
-              {
-                "id": "5498",
-                "pos": 3
-              },
-              {
-                "id": "868",
-                "pos": 4
-              },
-              {
-                "id": "4665",
-                "pos": 6
-              }
-            ],
-            "state": "post",
+            "date": "2027-03-12T11:30Z",
+            "id": "401940412",
+            "label": "Practice 1",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
-            "type": "Race"
-          }
-        ],
-        "short": "Qatar Airways Australian Grand Prix",
-        "start": "2026-03-06T01:30Z"
-      },
-      {
-        "circuit": "Shanghai International Circuit",
-        "city": "Shanghai",
-        "country": "China",
-        "end": "2026-03-15T07:00Z",
-        "gp": "Chinese Grand Prix",
-        "id": "600057428",
-        "name": "Heineken Chinese Grand Prix",
-        "sessions": [
+            "type": "FP1"
+          },
           {
-            "date": "2026-03-14T03:00Z",
-            "id": "401839035",
+            "date": "2027-03-12T15:30Z",
+            "id": "401940413",
+            "label": "Sprint qualifying",
+            "order": [],
+            "state": "pre",
+            "tbd": false,
+            "tv": "Apple TV",
+            "type": "SS"
+          },
+          {
+            "date": "2027-03-13T12:00Z",
+            "id": "401940414",
             "label": "Sprint",
-            "order": [
-              {
-                "id": "5503",
-                "pos": 1
-              },
-              {
-                "id": "5498",
-                "pos": 2
-              },
-              {
-                "id": "868",
-                "pos": 3
-              },
-              {
-                "id": "5829",
-                "pos": 5
-              },
-              {
-                "id": "4665",
-                "pos": 9
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "SR"
           },
           {
-            "date": "2026-03-15T07:00Z",
-            "id": "401839037",
+            "date": "2027-03-13T16:00Z",
+            "id": "401940415",
+            "label": "Qualifying",
+            "order": [],
+            "state": "pre",
+            "tbd": false,
+            "tv": "Apple TV",
+            "type": "Qual"
+          },
+          {
+            "date": "2027-03-14T15:00Z",
+            "id": "401940516",
             "label": "Race",
-            "order": [
-              {
-                "id": "5829",
-                "pos": 1
-              },
-              {
-                "id": "5503",
-                "pos": 2
-              },
-              {
-                "id": "868",
-                "pos": 3
-              },
-              {
-                "id": "5498",
-                "pos": 4
-              },
-              {
-                "id": "4665",
-                "pos": 16
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
+            "tbd": false,
+            "tv": "Apple TV",
+            "type": "Race"
+          }
+        ],
+        "short": "Gulf Air Bahrain Grand Prix",
+        "start": "2027-03-12T11:30Z"
+      },
+      {
+        "circuit": "Jeddah Street Circuit",
+        "city": "Jeddah",
+        "country": "Saudi Arabia",
+        "end": "2027-03-21T18:00Z",
+        "id": "600063501",
+        "name": "STC Saudi Arabian Grand Prix",
+        "sessions": [
+          {
+            "date": "2027-03-21T18:00Z",
+            "id": "401940521",
+            "label": "Race",
+            "order": [],
+            "state": "pre",
+            "tbd": false,
+            "tv": "Apple TV",
+            "type": "Race"
+          }
+        ],
+        "short": "STC Saudi Arabian Grand Prix",
+        "start": "2027-03-19T13:30Z"
+      },
+      {
+        "circuit": "Melbourne Grand Prix Circuit",
+        "city": "Melbourne",
+        "country": "Australia",
+        "end": "2027-04-04T05:00Z",
+        "id": "600063502",
+        "name": "Moët & Chandon Australian Grand Prix",
+        "sessions": [
+          {
+            "date": "2027-04-03T01:00Z",
+            "id": "401940524",
+            "label": "Sprint",
+            "order": [],
+            "state": "pre",
+            "tbd": false,
+            "tv": "Apple TV",
+            "type": "SR"
+          },
+          {
+            "date": "2027-04-04T05:00Z",
+            "id": "401940526",
+            "label": "Race",
+            "order": [],
+            "state": "pre",
+            "tbd": false,
+            "tv": "Apple TV",
+            "type": "Race"
+          }
+        ],
+        "short": "Moët & Chandon Australian Grand Prix",
+        "start": "2027-04-02T01:30Z"
+      },
+      {
+        "circuit": "Suzuka International Racing Course",
+        "city": "Suzuka",
+        "country": "Japan",
+        "end": "2027-04-11T06:00Z",
+        "id": "600063503",
+        "name": "Lenovo Japanese Grand Prix",
+        "sessions": [
+          {
+            "date": "2027-04-10T02:00Z",
+            "id": "401940529",
+            "label": "Sprint",
+            "order": [],
+            "state": "pre",
+            "tbd": false,
+            "tv": "Apple TV",
+            "type": "SR"
+          },
+          {
+            "date": "2027-04-11T06:00Z",
+            "id": "401940531",
+            "label": "Race",
+            "order": [],
+            "state": "pre",
+            "tbd": false,
+            "tv": "Apple TV",
+            "type": "Race"
+          }
+        ],
+        "short": "Lenovo Japanese Grand Prix",
+        "start": "2027-04-09T02:30Z"
+      },
+      {
+        "circuit": "Shanghai International Circuit",
+        "city": "Shanghai",
+        "country": "China",
+        "end": "2027-04-18T07:00Z",
+        "id": "600063504",
+        "name": "Heineken Chinese Grand Prix",
+        "sessions": [
+          {
+            "date": "2027-04-18T07:00Z",
+            "id": "401940536",
+            "label": "Race",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
         "short": "Heineken Chinese Grand Prix",
-        "start": "2026-03-13T03:30Z"
-      },
-      {
-        "circuit": "Suzuka International Racing Course",
-        "city": "Suzuka",
-        "country": "Japan",
-        "end": "2026-03-29T05:00Z",
-        "gp": "Japanese Grand Prix",
-        "id": "600057429",
-        "name": "Aramco Japanese Grand Prix",
-        "sessions": [
-          {
-            "date": "2026-03-29T05:00Z",
-            "id": "401839042",
-            "label": "Race",
-            "order": [
-              {
-                "id": "5829",
-                "pos": 1
-              },
-              {
-                "id": "5752",
-                "pos": 2
-              },
-              {
-                "id": "5498",
-                "pos": 3
-              },
-              {
-                "id": "5503",
-                "pos": 4
-              },
-              {
-                "id": "868",
-                "pos": 6
-              },
-              {
-                "id": "4665",
-                "pos": 8
-              }
-            ],
-            "state": "post",
-            "tbd": false,
-            "tv": "Apple TV",
-            "type": "Race"
-          }
-        ],
-        "short": "Aramco Japanese Grand Prix",
-        "start": "2026-03-27T02:30Z"
-      },
-      {
-        "circuit": "Bahrain International Circuit",
-        "city": "Sakhir",
-        "country": "Bahrain",
-        "end": "2026-04-12T15:00Z",
-        "id": "600057430",
-        "name": "Gulf Air Bahrain Grand Prix",
-        "sessions": [
-          {
-            "date": "2026-04-12T15:00Z",
-            "id": "401839047",
-            "label": "Race",
-            "order": [],
-            "state": "off",
-            "tbd": false,
-            "tv": null,
-            "type": "Race"
-          }
-        ],
-        "short": "Gulf Air Bahrain Grand Prix",
-        "start": "2026-04-10T11:30Z"
-      },
-      {
-        "circuit": "Jeddah Street Circuit",
-        "city": "Jeddah",
-        "country": "Saudi Arabia",
-        "end": "2026-04-19T17:00Z",
-        "id": "600057431",
-        "name": "STC Saudi Arabian Grand Prix",
-        "sessions": [
-          {
-            "date": "2026-04-19T17:00Z",
-            "id": "401839052",
-            "label": "Race",
-            "order": [],
-            "state": "off",
-            "tbd": false,
-            "tv": null,
-            "type": "Race"
-          }
-        ],
-        "short": "STC Saudi Arabian Grand Prix",
-        "start": "2026-04-17T13:30Z"
+        "start": "2027-04-16T05:30Z"
       },
       {
         "circuit": "Miami International Autodrome",
         "city": "Florida",
         "country": "USA",
-        "end": "2026-05-03T17:00Z",
-        "gp": "Miami Grand Prix",
-        "id": "600057432",
-        "name": "Crypto.com Miami Grand Prix",
+        "end": "2027-05-02T20:00Z",
+        "id": "600063505",
+        "name": "Hard Rock Miami Grand Prix",
         "sessions": [
           {
-            "date": "2026-05-02T16:00Z",
-            "id": "401839055",
-            "label": "Sprint",
-            "order": [
-              {
-                "id": "5579",
-                "pos": 1
-              },
-              {
-                "id": "5752",
-                "pos": 2
-              },
-              {
-                "id": "5498",
-                "pos": 3
-              },
-              {
-                "id": "5503",
-                "pos": 4
-              },
-              {
-                "id": "4665",
-                "pos": 5
-              },
-              {
-                "id": "5829",
-                "pos": 6
-              },
-              {
-                "id": "868",
-                "pos": 7
-              }
-            ],
-            "state": "post",
-            "tbd": false,
-            "tv": "Apple TV",
-            "type": "SR"
-          },
-          {
-            "date": "2026-05-03T17:00Z",
-            "id": "401839057",
+            "date": "2027-05-02T20:00Z",
+            "id": "401940541",
             "label": "Race",
-            "order": [
-              {
-                "id": "5829",
-                "pos": 1
-              },
-              {
-                "id": "5579",
-                "pos": 2
-              },
-              {
-                "id": "5752",
-                "pos": 3
-              },
-              {
-                "id": "5503",
-                "pos": 4
-              },
-              {
-                "id": "4665",
-                "pos": 5
-              },
-              {
-                "id": "868",
-                "pos": 6
-              },
-              {
-                "id": "5498",
-                "pos": 8
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
-        "short": "Crypto.com Miami Grand Prix",
-        "start": "2026-05-01T16:00Z"
+        "short": "Hard Rock Miami Grand Prix",
+        "start": "2027-04-30T17:30Z"
       },
       {
         "circuit": "Circuit Gilles-Villeneuve",
         "city": "Montreal",
         "country": "Canada",
-        "end": "2026-05-24T20:00Z",
-        "gp": "Canadian Grand Prix",
-        "id": "600057433",
-        "name": "Lenovo Canadian Grand Prix",
+        "end": "2027-05-23T19:00Z",
+        "id": "600063506",
+        "name": "AWS Canadian Grand Prix",
         "sessions": [
           {
-            "date": "2026-05-23T16:00Z",
-            "id": "401839060",
+            "date": "2027-05-22T16:00Z",
+            "id": "401940544",
             "label": "Sprint",
-            "order": [
-              {
-                "id": "5503",
-                "pos": 1
-              },
-              {
-                "id": "5579",
-                "pos": 2
-              },
-              {
-                "id": "5829",
-                "pos": 3
-              },
-              {
-                "id": "5498",
-                "pos": 5
-              },
-              {
-                "id": "868",
-                "pos": 6
-              },
-              {
-                "id": "4665",
-                "pos": 7
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
-            "tv": "Apple TV, Netflix",
+            "tv": "Apple TV",
             "type": "SR"
           },
           {
-            "date": "2026-05-24T20:00Z",
-            "id": "401839062",
+            "date": "2027-05-23T19:00Z",
+            "id": "401940546",
             "label": "Race",
-            "order": [
-              {
-                "id": "5829",
-                "pos": 1
-              },
-              {
-                "id": "868",
-                "pos": 2
-              },
-              {
-                "id": "4665",
-                "pos": 3
-              },
-              {
-                "id": "5498",
-                "pos": 4
-              },
-              {
-                "id": "5503",
-                "pos": 19
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
-            "tv": "Apple TV, Netflix",
+            "tv": "Apple TV",
             "type": "Race"
           }
         ],
-        "short": "Lenovo Canadian Grand Prix",
-        "start": "2026-05-22T16:30Z"
+        "short": "AWS Canadian Grand Prix",
+        "start": "2027-05-21T16:30Z"
       },
       {
         "circuit": "Circuit de Monaco",
         "city": "Monte Carlo",
         "country": "Monaco",
-        "end": "2026-06-07T13:00Z",
-        "gp": "Monaco Grand Prix",
-        "id": "600057434",
-        "name": "Monaco Grand Prix",
+        "end": "2027-06-06T13:00Z",
+        "id": "600063507",
+        "name": "Louis Vuitton Monaco Grand Prix",
         "sessions": [
           {
-            "date": "2026-06-07T13:00Z",
-            "id": "401839067",
+            "date": "2027-06-05T10:00Z",
+            "id": "401940549",
+            "label": "Sprint",
+            "order": [],
+            "state": "pre",
+            "tbd": false,
+            "tv": "Apple TV",
+            "type": "SR"
+          },
+          {
+            "date": "2027-06-06T13:00Z",
+            "id": "401940551",
             "label": "Race",
-            "order": [
-              {
-                "id": "5829",
-                "pos": 1
-              },
-              {
-                "id": "868",
-                "pos": 2
-              },
-              {
-                "id": "5790",
-                "pos": 3
-              },
-              {
-                "id": "5503",
-                "pos": 12
-              },
-              {
-                "id": "5498",
-                "pos": 17
-              },
-              {
-                "id": "4665",
-                "pos": 22
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
-        "short": "Monaco Grand Prix",
-        "start": "2026-06-05T11:30Z"
+        "short": "Louis Vuitton Monaco Grand Prix",
+        "start": "2027-06-04T10:30Z"
       },
       {
-        "circuit": "Circuit De Catalunya",
-        "city": "Barcelona",
-        "country": "Spain",
-        "end": "2026-06-14T13:00Z",
-        "gp": "Barcelona Grand Prix",
-        "id": "600057435",
-        "name": "MSC Cruises Barcelona-Catalunya Grand Prix",
+        "circuit": "Autódromo Internacional Do Algarve",
+        "city": "Portimao",
+        "country": "Portugal",
+        "end": "2027-06-20T14:00Z",
+        "id": "600063508",
+        "name": "MSC Cruises Portuguese Grand Prix",
         "sessions": [
           {
-            "date": "2026-06-14T13:00Z",
-            "id": "401839072",
+            "date": "2027-06-20T14:00Z",
+            "id": "401940556",
             "label": "Race",
-            "order": [
-              {
-                "id": "868",
-                "pos": 1
-              },
-              {
-                "id": "5503",
-                "pos": 2
-              },
-              {
-                "id": "5579",
-                "pos": 3
-              },
-              {
-                "id": "4665",
-                "pos": 4
-              },
-              {
-                "id": "5498",
-                "pos": 15
-              },
-              {
-                "id": "5829",
-                "pos": 16
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
-        "short": "MSC Cruises Barcelona-Catalunya Grand Prix",
-        "start": "2026-06-12T11:30Z"
-      },
-      {
-        "circuit": "Red Bull Ring",
-        "city": "Spielberg",
-        "country": "Austria",
-        "end": "2026-06-28T13:00Z",
-        "gp": "Austrian Grand Prix",
-        "id": "600057436",
-        "name": "Lenovo Austrian Grand Prix",
-        "sessions": [
-          {
-            "date": "2026-06-28T13:00Z",
-            "id": "401839077",
-            "label": "Race",
-            "order": [
-              {
-                "id": "5503",
-                "pos": 1
-              },
-              {
-                "id": "4665",
-                "pos": 2
-              },
-              {
-                "id": "5829",
-                "pos": 3
-              },
-              {
-                "id": "868",
-                "pos": 5
-              },
-              {
-                "id": "5498",
-                "pos": 8
-              }
-            ],
-            "state": "post",
-            "tbd": false,
-            "tv": "Apple TV",
-            "type": "Race"
-          }
-        ],
-        "short": "Lenovo Austrian Grand Prix",
-        "start": "2026-06-26T11:30Z"
+        "short": "MSC Cruises Portuguese Grand Prix",
+        "start": "2027-06-18T12:30Z"
       },
       {
         "circuit": "Silverstone Circuit",
         "city": "Silverstone",
         "country": "Britain",
-        "end": "2026-07-05T14:00Z",
-        "gp": "British Grand Prix",
-        "id": "600057437",
-        "name": "Pirelli British Grand Prix",
+        "end": "2027-07-04T14:00Z",
+        "id": "600063509",
+        "name": "Tag Heuer British Grand Prix",
         "sessions": [
           {
-            "date": "2026-07-04T11:00Z",
-            "id": "401839080",
+            "date": "2027-07-03T11:00Z",
+            "id": "401940559",
             "label": "Sprint",
-            "order": [
-              {
-                "id": "5829",
-                "pos": 1
-              },
-              {
-                "id": "868",
-                "pos": 2
-              },
-              {
-                "id": "5579",
-                "pos": 3
-              },
-              {
-                "id": "5503",
-                "pos": 4
-              },
-              {
-                "id": "5498",
-                "pos": 5
-              },
-              {
-                "id": "4665",
-                "pos": 6
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "SR"
           },
           {
-            "date": "2026-07-05T14:00Z",
-            "id": "401839082",
+            "date": "2027-07-04T14:00Z",
+            "id": "401940561",
             "label": "Race",
-            "order": [
-              {
-                "id": "5498",
-                "pos": 1
-              },
-              {
-                "id": "5503",
-                "pos": 2
-              },
-              {
-                "id": "868",
-                "pos": 3
-              },
-              {
-                "id": "5829",
-                "pos": 15
-              },
-              {
-                "id": "4665",
-                "pos": 20
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
-        "short": "Pirelli British Grand Prix",
-        "start": "2026-07-03T11:30Z"
+        "short": "Tag Heuer British Grand Prix",
+        "start": "2027-07-02T11:30Z"
+      },
+      {
+        "circuit": "Red Bull Ring",
+        "city": "Spielberg",
+        "country": "Austria",
+        "end": "2027-07-11T13:00Z",
+        "id": "600063510",
+        "name": "Qatar Airways Austrian Grand Prix",
+        "sessions": [
+          {
+            "date": "2027-07-11T13:00Z",
+            "id": "401940566",
+            "label": "Race",
+            "order": [],
+            "state": "pre",
+            "tbd": false,
+            "tv": "Apple TV",
+            "type": "Race"
+          }
+        ],
+        "short": "Qatar Airways Austrian Grand Prix",
+        "start": "2027-07-09T11:30Z"
       },
       {
         "circuit": "Circuit de Spa-Francorchamps",
         "city": "Stavelot",
         "country": "Belgium",
-        "end": "2026-07-19T13:00Z",
-        "gp": "Belgian Grand Prix",
-        "id": "600057439",
-        "name": "Moët & Chandon Belgian Grand Prix",
+        "end": "2027-07-25T13:00Z",
+        "id": "600063511",
+        "name": "MSC Cruises Belgian Grand Prix",
         "sessions": [
           {
-            "date": "2026-07-19T13:00Z",
-            "id": "401839087",
+            "date": "2027-07-25T13:00Z",
+            "id": "401940571",
             "label": "Race",
-            "order": [
-              {
-                "id": "5829",
-                "pos": 1
-              },
-              {
-                "id": "5498",
-                "pos": 2
-              },
-              {
-                "id": "4665",
-                "pos": 3
-              },
-              {
-                "id": "868",
-                "pos": 4
-              },
-              {
-                "id": "5503",
-                "pos": 22
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
-        "short": "Moët & Chandon Belgian Grand Prix",
-        "start": "2026-07-17T11:30Z"
+        "short": "MSC Cruises Belgian Grand Prix",
+        "start": "2027-07-23T11:30Z"
       },
       {
         "circuit": "Hungaroring",
         "city": "Budapest",
         "country": "Hungary",
-        "end": "2026-07-26T13:00Z",
-        "gp": "Hungarian Grand Prix",
-        "id": "600057440",
-        "name": "AWS Hungarian Grand Prix",
+        "end": "2027-08-01T13:00Z",
+        "id": "600063512",
+        "name": "Aramco Hungarian Grand Prix",
         "sessions": [
           {
-            "date": "2026-07-26T13:00Z",
-            "id": "401839092",
+            "date": "2027-08-01T13:00Z",
+            "id": "401940576",
             "label": "Race",
-            "order": [
-              {
-                "id": "5579",
-                "pos": 1
-              },
-              {
-                "id": "4665",
-                "pos": 2
-              },
-              {
-                "id": "5829",
-                "pos": 3
-              },
-              {
-                "id": "5498",
-                "pos": 4
-              },
-              {
-                "id": "868",
-                "pos": 5
-              },
-              {
-                "id": "5503",
-                "pos": 7
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
-        "short": "AWS Hungarian Grand Prix",
-        "start": "2026-07-24T11:30Z"
-      },
-      {
-        "circuit": "Circuit Park Zandvoort",
-        "city": "Zandvoort",
-        "country": "Netherlands",
-        "end": "2026-08-23T13:00Z",
-        "gp": "Dutch Grand Prix",
-        "id": "600057441",
-        "name": "Heineken Dutch Grand Prix",
-        "sessions": [
-          {
-            "date": "2026-08-22T10:00Z",
-            "id": "401839095",
-            "label": "Sprint",
-            "order": [
-              {
-                "id": "5503",
-                "pos": 1
-              },
-              {
-                "id": "5498",
-                "pos": 2
-              },
-              {
-                "id": "5579",
-                "pos": 3
-              },
-              {
-                "id": "5829",
-                "pos": 4
-              },
-              {
-                "id": "4665",
-                "pos": 6
-              },
-              {
-                "id": "868",
-                "pos": 7
-              }
-            ],
-            "state": "post",
-            "tbd": false,
-            "tv": "Apple TV",
-            "type": "SR"
-          },
-          {
-            "date": "2026-08-23T13:00Z",
-            "id": "401839097",
-            "label": "Race",
-            "order": [
-              {
-                "id": "5579",
-                "pos": 1
-              },
-              {
-                "id": "5829",
-                "pos": 2
-              },
-              {
-                "id": "5503",
-                "pos": 3
-              },
-              {
-                "id": "868",
-                "pos": 4
-              },
-              {
-                "id": "5498",
-                "pos": 5
-              },
-              {
-                "id": "4665",
-                "pos": 22
-              }
-            ],
-            "state": "post",
-            "tbd": false,
-            "tv": "Apple TV",
-            "type": "Race"
-          }
-        ],
-        "short": "Heineken Dutch Grand Prix",
-        "start": "2026-08-21T10:30Z"
+        "short": "Aramco Hungarian Grand Prix",
+        "start": "2027-07-30T11:30Z"
       },
       {
         "circuit": "Autodromo Nazionale Monza",
         "city": "Monza",
         "country": "Italy",
-        "end": "2026-09-06T13:00Z",
-        "gp": "Italian Grand Prix",
-        "id": "600057442",
+        "end": "2027-09-05T13:00Z",
+        "id": "600063513",
         "name": "Pirelli Italian Grand Prix",
         "sessions": [
           {
-            "date": "2026-09-06T13:00Z",
-            "id": "401839102",
+            "date": "2027-09-04T10:00Z",
+            "id": "401940579",
+            "label": "Sprint",
+            "order": [],
+            "state": "pre",
+            "tbd": false,
+            "tv": "Apple TV",
+            "type": "SR"
+          },
+          {
+            "date": "2027-09-05T13:00Z",
+            "id": "401940581",
             "label": "Race",
-            "order": [
-              {
-                "id": "5829",
-                "pos": 1
-              },
-              {
-                "id": "5503",
-                "pos": 2
-              },
-              {
-                "id": "4665",
-                "pos": 3
-              },
-              {
-                "id": "868",
-                "pos": 6
-              },
-              {
-                "id": "5498",
-                "pos": 22
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
         "short": "Pirelli Italian Grand Prix",
-        "start": "2026-09-04T10:30Z"
+        "start": "2027-09-03T10:30Z"
       },
       {
         "circuit": "Madring",
         "city": "Madrid",
         "country": "Spain",
-        "end": "2026-09-13T13:00Z",
-        "gp": "Spanish Grand Prix",
-        "id": "600057443",
-        "name": "Tag Heuer Spanish Grand Prix",
+        "end": "2027-09-12T13:00Z",
+        "id": "600063514",
+        "name": "Lenovo Spanish Grand Prix",
         "sessions": [
           {
-            "date": "2026-09-13T13:00Z",
-            "id": "401839107",
+            "date": "2027-09-12T13:00Z",
+            "id": "401940586",
             "label": "Race",
-            "order": [
-              {
-                "id": "5829",
-                "pos": 1
-              },
-              {
-                "id": "4665",
-                "pos": 2
-              },
-              {
-                "id": "5579",
-                "pos": 3
-              },
-              {
-                "id": "5498",
-                "pos": 4
-              },
-              {
-                "id": "5503",
-                "pos": 5
-              },
-              {
-                "id": "868",
-                "pos": 22
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
-        "short": "Tag Heuer Spanish Grand Prix",
-        "start": "2026-09-11T11:30Z"
+        "short": "Lenovo Spanish Grand Prix",
+        "start": "2027-09-10T11:30Z"
       },
       {
         "circuit": "Baku City Circuit",
         "city": "Baku",
         "country": "Azerbaijan",
-        "end": "2026-09-26T11:00Z",
-        "gp": "Azerbaijan Grand Prix",
-        "id": "600057444",
+        "end": "2027-09-26T11:00Z",
+        "id": "600063515",
         "name": "Qatar Airways Azerbaijan Grand Prix",
         "sessions": [
           {
-            "date": "2026-09-26T11:00Z",
-            "id": "401839112",
+            "date": "2027-09-26T11:00Z",
+            "id": "401940591",
             "label": "Race",
-            "order": [
-              {
-                "id": "5503",
-                "pos": 1
-              },
-              {
-                "id": "4665",
-                "pos": 2
-              },
-              {
-                "id": "5790",
-                "pos": 3
-              },
-              {
-                "id": "5498",
-                "pos": 4
-              },
-              {
-                "id": "5829",
-                "pos": 5
-              },
-              {
-                "id": "868",
-                "pos": 6
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
         "short": "Qatar Airways Azerbaijan Grand Prix",
-        "start": "2026-09-24T08:30Z"
+        "start": "2027-09-24T08:30Z"
       },
       {
-        "circuit": "Sepang International Circuit",
-        "city": "Kuala Lumpur",
-        "country": "Malaysia",
-        "end": "2026-10-04T07:00Z",
-        "gp": "Bahrain Grand Prix in Malaysia",
-        "id": "600060990",
-        "name": "Gulf Air Bahrain Grand Prix in Malaysia",
+        "circuit": "Istanbul Racing Circuit",
+        "city": "Istanbul",
+        "country": "Türkiye",
+        "end": "2027-10-03T12:00Z",
+        "id": "600063516",
+        "name": "MSC Cruises Turkish Grand Prix",
         "sessions": [
           {
-            "date": "2026-10-04T07:00Z",
-            "id": "401901650",
+            "date": "2027-10-03T12:00Z",
+            "id": "401940596",
             "label": "Race",
-            "order": [
-              {
-                "id": "4665",
-                "pos": 1
-              },
-              {
-                "id": "5829",
-                "pos": 2
-              },
-              {
-                "id": "868",
-                "pos": 3
-              },
-              {
-                "id": "5498",
-                "pos": 4
-              },
-              {
-                "id": "5503",
-                "pos": 20
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
-        "short": "Gulf Air Bahrain GP in Malaysia",
-        "start": "2026-10-02T04:30Z"
+        "short": "MSC Cruises Turkish Grand Prix",
+        "start": "2027-10-01T10:30Z"
       },
       {
         "circuit": "Marina Bay Street Circuit",
         "city": "Singapore",
         "country": "Singapore",
-        "end": "2026-10-11T12:00Z",
-        "gp": "Singapore Grand Prix",
-        "id": "600057445",
+        "end": "2027-10-10T12:00Z",
+        "id": "600063517",
         "name": "Singapore Airlines Singapore Grand Prix",
         "sessions": [
           {
-            "date": "2026-10-10T09:00Z",
-            "id": "401839115",
-            "label": "Sprint",
-            "order": [
-              {
-                "id": "4665",
-                "pos": 1
-              },
-              {
-                "id": "868",
-                "pos": 2
-              },
-              {
-                "id": "5498",
-                "pos": 3
-              },
-              {
-                "id": "5829",
-                "pos": 4
-              },
-              {
-                "id": "5503",
-                "pos": 20
-              }
-            ],
-            "state": "post",
-            "tbd": false,
-            "tv": "Apple TV",
-            "type": "SR"
-          },
-          {
-            "date": "2026-10-11T12:00Z",
-            "id": "401839117",
+            "date": "2027-10-10T12:00Z",
+            "id": "401940601",
             "label": "Race",
-            "order": [
-              {
-                "id": "4665",
-                "pos": 1
-              },
-              {
-                "id": "5498",
-                "pos": 2
-              },
-              {
-                "id": "5829",
-                "pos": 3
-              },
-              {
-                "id": "868",
-                "pos": 6
-              },
-              {
-                "id": "5503",
-                "pos": 9
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
         "short": "Singapore Airlines Singapore Grand Prix",
-        "start": "2026-10-09T08:30Z"
+        "start": "2027-10-08T09:30Z"
       },
       {
         "circuit": "Circuit of the Americas",
         "city": "Austin",
         "country": "USA",
-        "end": "2026-10-25T20:00Z",
-        "gp": "United States Grand Prix",
-        "id": "600057446",
-        "name": "MSC Cruises United States Grand Prix",
+        "end": "2027-10-24T20:00Z",
+        "id": "600063518",
+        "name": "Pirelli United States Grand Prix",
         "sessions": [
           {
-            "date": "2026-10-25T20:00Z",
-            "id": "401839122",
+            "date": "2027-10-24T20:00Z",
+            "id": "401940606",
             "label": "Race",
-            "order": [
-              {
-                "id": "5829",
-                "pos": 1
-              },
-              {
-                "id": "5498",
-                "pos": 2
-              },
-              {
-                "id": "4665",
-                "pos": 3
-              },
-              {
-                "id": "868",
-                "pos": 4
-              },
-              {
-                "id": "5503",
-                "pos": 8
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
-        "short": "MSC Cruises United States Grand Prix",
-        "start": "2026-10-23T17:30Z"
+        "short": "Pirelli United States Grand Prix",
+        "start": "2027-10-22T17:30Z"
       },
       {
         "circuit": "Autodromo Hermanos Rodriguez",
         "city": "Mexico City",
         "country": "Mexico",
-        "end": "2026-11-01T20:00Z",
-        "gp": "Mexico City Grand Prix",
-        "id": "600057447",
+        "end": "2027-10-31T20:00Z",
+        "id": "600063519",
         "name": "Mexico City Grand Prix",
         "sessions": [
           {
-            "date": "2026-11-01T20:00Z",
-            "id": "401839127",
+            "date": "2027-10-31T20:00Z",
+            "id": "401940611",
             "label": "Race",
-            "order": [
-              {
-                "id": "4665",
-                "pos": 1
-              },
-              {
-                "id": "868",
-                "pos": 2
-              },
-              {
-                "id": "5829",
-                "pos": 3
-              },
-              {
-                "id": "5498",
-                "pos": 4
-              },
-              {
-                "id": "5503",
-                "pos": 6
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
         "short": "Mexico City Grand Prix",
-        "start": "2026-10-30T18:30Z"
+        "start": "2027-10-29T17:30Z"
       },
       {
         "circuit": "Autodromo Jose Carlos Pace",
         "city": "Sao Paulo",
         "country": "Brazil",
-        "end": "2026-11-08T17:00Z",
-        "gp": "Brazilian Grand Prix",
-        "id": "600057448",
-        "name": "MSC Cruises São Paulo Grand Prix",
+        "end": "2027-11-07T17:00Z",
+        "id": "600063520",
+        "name": "Heineken São Paulo Grand Prix",
         "sessions": [
           {
-            "date": "2026-11-08T17:00Z",
-            "id": "401839132",
+            "date": "2027-11-06T14:00Z",
+            "id": "401940614",
+            "label": "Sprint",
+            "order": [],
+            "state": "pre",
+            "tbd": false,
+            "tv": "Apple TV",
+            "type": "SR"
+          },
+          {
+            "date": "2027-11-07T17:00Z",
+            "id": "401940616",
             "label": "Race",
-            "order": [
-              {
-                "id": "5579",
-                "pos": 1
-              },
-              {
-                "id": "4665",
-                "pos": 2
-              },
-              {
-                "id": "5790",
-                "pos": 3
-              },
-              {
-                "id": "5503",
-                "pos": 4
-              },
-              {
-                "id": "5829",
-                "pos": 5
-              },
-              {
-                "id": "5498",
-                "pos": 8
-              },
-              {
-                "id": "868",
-                "pos": 9
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
-        "short": "MSC Cruises São Paulo Grand Prix",
-        "start": "2026-11-06T15:30Z"
+        "short": "Heineken São Paulo Grand Prix",
+        "start": "2027-11-05T14:30Z"
       },
       {
         "circuit": "Las Vegas Street Circuit",
         "city": "Nevada",
         "country": "USA",
-        "end": "2026-11-22T04:00Z",
-        "gp": "Las Vegas Grand Prix",
-        "id": "600057449",
+        "end": "2027-11-21T04:00Z",
+        "id": "600063521",
         "name": "Heineken Las Vegas Grand Prix",
         "sessions": [
           {
-            "date": "2026-11-22T04:00Z",
-            "id": "401839137",
+            "date": "2027-11-21T04:00Z",
+            "id": "401940621",
             "label": "Race",
-            "order": [
-              {
-                "id": "4665",
-                "pos": 1
-              },
-              {
-                "id": "5579",
-                "pos": 2
-              },
-              {
-                "id": "5752",
-                "pos": 3
-              },
-              {
-                "id": "5829",
-                "pos": 4
-              },
-              {
-                "id": "868",
-                "pos": 7
-              },
-              {
-                "id": "5503",
-                "pos": 9
-              },
-              {
-                "id": "5498",
-                "pos": 10
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
         "short": "Heineken Las Vegas Grand Prix",
-        "start": "2026-11-20T00:30Z"
+        "start": "2027-11-19T00:30Z"
       },
       {
         "circuit": "Lusail International Circuit",
         "city": "Lusail",
         "country": "Qatar",
-        "end": "2026-11-29T16:00Z",
-        "gp": "Qatar Grand Prix",
-        "id": "600057450",
+        "end": "2027-12-05T16:00Z",
+        "id": "600063522",
         "name": "Qatar Airways Qatar Grand Prix",
         "sessions": [
           {
-            "date": "2026-11-29T16:00Z",
-            "id": "401839142",
+            "date": "2027-12-04T14:00Z",
+            "id": "401940624",
+            "label": "Sprint",
+            "order": [],
+            "state": "pre",
+            "tbd": false,
+            "tv": "Apple TV",
+            "type": "SR"
+          },
+          {
+            "date": "2027-12-05T16:00Z",
+            "id": "401940626",
             "label": "Race",
-            "order": [
-              {
-                "id": "5829",
-                "pos": 1
-              },
-              {
-                "id": "5503",
-                "pos": 2
-              },
-              {
-                "id": "5752",
-                "pos": 3
-              },
-              {
-                "id": "4665",
-                "pos": 4
-              },
-              {
-                "id": "868",
-                "pos": 6
-              },
-              {
-                "id": "5498",
-                "pos": 7
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
         "short": "Qatar Airways Qatar Grand Prix",
-        "start": "2026-11-27T13:30Z"
+        "start": "2027-12-03T13:30Z"
       },
       {
         "circuit": "Yas Marina Circuit",
         "city": "Abu Dhabi",
         "country": "United Arab Emirates",
-        "end": "2026-12-06T13:00Z",
-        "gp": "Abu Dhabi Grand Prix",
-        "id": "600057451",
+        "end": "2027-12-12T13:00Z",
+        "id": "600063523",
         "name": "Etihad Airways Abu Dhabi Grand Prix",
         "sessions": [
           {
-            "date": "2026-12-04T09:30Z",
-            "id": "401839143",
-            "label": "Practice 1",
-            "order": [
-              {
-                "id": "4665",
-                "pos": 1
-              },
-              {
-                "id": "5498",
-                "pos": 2
-              },
-              {
-                "id": "868",
-                "pos": 3
-              },
-              {
-                "id": "5752",
-                "pos": 4
-              },
-              {
-                "id": "5808",
-                "pos": 5
-              },
-              {
-                "id": "5829",
-                "pos": 6
-              },
-              {
-                "id": "5788",
-                "pos": 7
-              },
-              {
-                "id": "5579",
-                "pos": 8
-              },
-              {
-                "id": "5789",
-                "pos": 9
-              },
-              {
-                "id": "5501",
-                "pos": 10
-              },
-              {
-                "id": "4686",
-                "pos": 11
-              },
-              {
-                "id": "5855",
-                "pos": 12
-              },
-              {
-                "id": "5835",
-                "pos": 13
-              },
-              {
-                "id": "4396",
-                "pos": 14
-              },
-              {
-                "id": "5823",
-                "pos": 15
-              },
-              {
-                "id": "5741",
-                "pos": 16
-              },
-              {
-                "id": "5592",
-                "pos": 17
-              },
-              {
-                "id": "5912",
-                "pos": 18
-              },
-              {
-                "id": "4472",
-                "pos": 19
-              },
-              {
-                "id": "4626",
-                "pos": 20
-              },
-              {
-                "id": "5868",
-                "pos": 21
-              },
-              {
-                "id": "4520",
-                "pos": 22
-              }
-            ],
-            "state": "post",
+            "date": "2027-12-11T10:00Z",
+            "id": "401940629",
+            "label": "Sprint",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
-            "type": "FP1"
+            "type": "SR"
           },
           {
-            "date": "2026-12-04T13:00Z",
-            "id": "401839144",
-            "label": "Practice 2",
-            "order": [
-              {
-                "id": "5579",
-                "pos": 1
-              },
-              {
-                "id": "4665",
-                "pos": 2
-              },
-              {
-                "id": "5503",
-                "pos": 3
-              },
-              {
-                "id": "5498",
-                "pos": 4
-              },
-              {
-                "id": "5829",
-                "pos": 5
-              },
-              {
-                "id": "5790",
-                "pos": 6
-              },
-              {
-                "id": "5752",
-                "pos": 7
-              },
-              {
-                "id": "868",
-                "pos": 8
-              },
-              {
-                "id": "5501",
-                "pos": 9
-              },
-              {
-                "id": "4396",
-                "pos": 10
-              },
-              {
-                "id": "5835",
-                "pos": 11
-              },
-              {
-                "id": "5823",
-                "pos": 12
-              },
-              {
-                "id": "5789",
-                "pos": 13
-              },
-              {
-                "id": "5741",
-                "pos": 14
-              },
-              {
-                "id": "5855",
-                "pos": 15
-              },
-              {
-                "id": "5912",
-                "pos": 16
-              },
-              {
-                "id": "4686",
-                "pos": 17
-              },
-              {
-                "id": "348",
-                "pos": 18
-              },
-              {
-                "id": "5592",
-                "pos": 19
-              },
-              {
-                "id": "4520",
-                "pos": 20
-              },
-              {
-                "id": "4472",
-                "pos": 21
-              },
-              {
-                "id": "4775",
-                "pos": 22
-              }
-            ],
-            "state": "post",
-            "tbd": false,
-            "tv": "Apple TV",
-            "type": "FP2"
-          },
-          {
-            "date": "2026-12-05T10:30Z",
-            "id": "401839145",
-            "label": "Practice 3",
-            "order": [
-              {
-                "id": "5579",
-                "pos": 1
-              },
-              {
-                "id": "5503",
-                "pos": 2
-              },
-              {
-                "id": "5752",
-                "pos": 3
-              },
-              {
-                "id": "4665",
-                "pos": 4
-              },
-              {
-                "id": "5829",
-                "pos": 5
-              },
-              {
-                "id": "5790",
-                "pos": 6
-              },
-              {
-                "id": "868",
-                "pos": 7
-              },
-              {
-                "id": "5498",
-                "pos": 8
-              },
-              {
-                "id": "5855",
-                "pos": 9
-              },
-              {
-                "id": "5835",
-                "pos": 10
-              },
-              {
-                "id": "5741",
-                "pos": 11
-              },
-              {
-                "id": "4396",
-                "pos": 12
-              },
-              {
-                "id": "5823",
-                "pos": 13
-              },
-              {
-                "id": "5789",
-                "pos": 14
-              },
-              {
-                "id": "5592",
-                "pos": 15
-              },
-              {
-                "id": "4686",
-                "pos": 16
-              },
-              {
-                "id": "5912",
-                "pos": 17
-              },
-              {
-                "id": "5501",
-                "pos": 18
-              },
-              {
-                "id": "348",
-                "pos": 19
-              },
-              {
-                "id": "4775",
-                "pos": 20
-              },
-              {
-                "id": "4520",
-                "pos": 21
-              },
-              {
-                "id": "4472",
-                "pos": 22
-              }
-            ],
-            "state": "post",
-            "tbd": false,
-            "tv": "Apple TV",
-            "type": "FP3"
-          },
-          {
-            "date": "2026-12-05T14:00Z",
-            "id": "401839146",
-            "label": "Qualifying",
-            "order": [
-              {
-                "id": "5790",
-                "pos": 1
-              },
-              {
-                "id": "5829",
-                "pos": 2
-              },
-              {
-                "id": "5503",
-                "pos": 3
-              },
-              {
-                "id": "4665",
-                "pos": 4
-              },
-              {
-                "id": "5752",
-                "pos": 5
-              },
-              {
-                "id": "868",
-                "pos": 6
-              },
-              {
-                "id": "5579",
-                "pos": 7
-              },
-              {
-                "id": "5498",
-                "pos": 8
-              },
-              {
-                "id": "5855",
-                "pos": 9
-              },
-              {
-                "id": "5741",
-                "pos": 10
-              },
-              {
-                "id": "5501",
-                "pos": 11
-              },
-              {
-                "id": "4396",
-                "pos": 12
-              },
-              {
-                "id": "5823",
-                "pos": 13
-              },
-              {
-                "id": "5789",
-                "pos": 14
-              },
-              {
-                "id": "4686",
-                "pos": 15
-              },
-              {
-                "id": "5835",
-                "pos": 16
-              },
-              {
-                "id": "5592",
-                "pos": 17
-              },
-              {
-                "id": "5912",
-                "pos": 18
-              },
-              {
-                "id": "348",
-                "pos": 19
-              },
-              {
-                "id": "4775",
-                "pos": 20
-              },
-              {
-                "id": "4520",
-                "pos": 21
-              },
-              {
-                "id": "4472",
-                "pos": 22
-              }
-            ],
-            "state": "post",
-            "tbd": false,
-            "tv": "Apple TV",
-            "type": "Qual"
-          },
-          {
-            "date": "2026-12-06T13:00Z",
-            "id": "401839147",
+            "date": "2027-12-12T13:00Z",
+            "id": "401940631",
             "label": "Race",
-            "order": [
-              {
-                "id": "4665",
-                "pos": 1
-              },
-              {
-                "id": "5752",
-                "pos": 2
-              },
-              {
-                "id": "5829",
-                "pos": 3
-              },
-              {
-                "id": "5503",
-                "pos": 4
-              },
-              {
-                "id": "5579",
-                "pos": 5
-              },
-              {
-                "id": "868",
-                "pos": 6
-              },
-              {
-                "id": "5498",
-                "pos": 7
-              },
-              {
-                "id": "5790",
-                "pos": 8
-              },
-              {
-                "id": "5501",
-                "pos": 9
-              },
-              {
-                "id": "5789",
-                "pos": 10
-              },
-              {
-                "id": "5823",
-                "pos": 11
-              },
-              {
-                "id": "4396",
-                "pos": 12
-              },
-              {
-                "id": "5741",
-                "pos": 13
-              },
-              {
-                "id": "4686",
-                "pos": 14
-              },
-              {
-                "id": "5912",
-                "pos": 15
-              },
-              {
-                "id": "348",
-                "pos": 16
-              },
-              {
-                "id": "5592",
-                "pos": 17
-              },
-              {
-                "id": "4775",
-                "pos": 18
-              },
-              {
-                "id": "4472",
-                "pos": 19
-              },
-              {
-                "id": "5835",
-                "pos": 20
-              },
-              {
-                "id": "4520",
-                "pos": 21
-              },
-              {
-                "id": "5855",
-                "pos": 22
-              }
-            ],
-            "state": "post",
+            "order": [],
+            "state": "pre",
             "tbd": false,
             "tv": "Apple TV",
             "type": "Race"
           }
         ],
         "short": "Etihad Airways Abu Dhabi Grand Prix",
-        "start": "2026-12-04T09:30Z"
+        "start": "2027-12-10T09:30Z"
       }
     ],
-    "names": {
-      "4626": "Stoffel Vandoorne",
-      "5788": "Frederik Vesti",
-      "5808": "Ayumu Iwasa",
-      "5833": "Luke Browning",
-      "5846": "Dino Beganovic",
-      "5854": "Paul Aron",
-      "5868": "Jak Crawford",
-      "5891": "Leonardo Fornaroli",
-      "5892": "Colton Herta",
-      "5909": "Freddie Slater",
-      "5910": "Gabriele Minì",
-      "5911": "Nikola Tsolov"
-    },
-    "nextSeason": {
-      "events": [
-        {
-          "circuit": "Bahrain International Circuit",
-          "city": "Sakhir",
-          "country": "Bahrain",
-          "end": "2027-03-14T15:00Z",
-          "id": "600063500",
-          "name": "Gulf Air Bahrain Grand Prix",
-          "sessions": [
-            {
-              "date": "2027-03-12T11:30Z",
-              "id": "401940412",
-              "label": "Practice 1",
-              "order": [],
-              "state": "pre",
-              "tbd": false,
-              "tv": "Apple TV",
-              "type": "FP1"
-            },
-            {
-              "date": "2027-03-12T15:30Z",
-              "id": "401940413",
-              "label": "Sprint qualifying",
-              "order": [],
-              "state": "pre",
-              "tbd": false,
-              "tv": "Apple TV",
-              "type": "SS"
-            },
-            {
-              "date": "2027-03-13T12:00Z",
-              "id": "401940414",
-              "label": "Sprint",
-              "order": [],
-              "state": "pre",
-              "tbd": false,
-              "tv": "Apple TV",
-              "type": "SR"
-            },
-            {
-              "date": "2027-03-13T16:00Z",
-              "id": "401940415",
-              "label": "Qualifying",
-              "order": [],
-              "state": "pre",
-              "tbd": false,
-              "tv": "Apple TV",
-              "type": "Qual"
-            },
-            {
-              "date": "2027-03-14T15:00Z",
-              "id": "401940516",
-              "label": "Race",
-              "order": [],
-              "state": "pre",
-              "tbd": false,
-              "tv": "Apple TV",
-              "type": "Race"
-            }
-          ],
-          "short": "Gulf Air Bahrain Grand Prix",
-          "start": "2027-03-12T11:30Z"
-        },
-        {
-          "circuit": "Jeddah Street Circuit",
-          "city": "Jeddah",
-          "country": "Saudi Arabia",
-          "end": "2027-03-21T18:00Z",
-          "id": "600063501",
-          "name": "STC Saudi Arabian Grand Prix",
-          "sessions": [
-            {
-              "date": "2027-03-19T13:30Z",
-              "id": "401940517",
-              "label": "Practice 1",
-              "order": [],
-              "state": "pre",
-              "tbd": false,
-              "tv": "Apple TV",
-              "type": "FP1"
-            },
-            {
-              "date": "2027-03-19T17:00Z",
-              "id": "401940518",
-              "label": "Practice 2",
-              "order": [],
-              "state": "pre",
-              "tbd": false,
-              "tv": "Apple TV",
-              "type": "FP2"
-            },
-            {
-              "date": "2027-03-20T13:30Z",
-              "id": "401940519",
-              "label": "Practice 3",
-              "order": [],
-              "state": "pre",
-              "tbd": false,
-              "tv": "Apple TV",
-              "type": "FP3"
-            },
-            {
-              "date": "2027-03-20T17:00Z",
-              "id": "401940520",
-              "label": "Qualifying",
-              "order": [],
-              "state": "pre",
-              "tbd": false,
-              "tv": "Apple TV",
-              "type": "Qual"
-            },
-            {
-              "date": "2027-03-21T18:00Z",
-              "id": "401940521",
-              "label": "Race",
-              "order": [],
-              "state": "pre",
-              "tbd": false,
-              "tv": "Apple TV",
-              "type": "Race"
-            }
-          ],
-          "short": "STC Saudi Arabian Grand Prix",
-          "start": "2027-03-19T13:30Z"
-        },
-        {
-          "circuit": "Melbourne Grand Prix Circuit",
-          "city": "Melbourne",
-          "country": "Australia",
-          "end": "2027-04-04T05:00Z",
-          "id": "600063502",
-          "name": "Moët & Chandon Australian Grand Prix",
-          "sessions": [
-            {
-              "date": "2027-04-02T01:30Z",
-              "id": "401940522",
-              "label": "Practice 1",
-              "order": [],
-              "state": "pre",
-              "tbd": false,
-              "tv": "Apple TV",
-              "type": "FP1"
-            },
-            {
-              "date": "2027-04-02T05:30Z",
-              "id": "401940523",
-              "label": "Sprint qualifying",
-              "order": [],
-              "state": "pre",
-              "tbd": false,
-              "tv": "Apple TV",
-              "type": "SS"
-            },
-            {
-              "date": "2027-04-03T01:00Z",
-              "id": "401940524",
-              "label": "Sprint",
-              "order": [],
-              "state": "pre",
-              "tbd": false,
-              "tv": "Apple TV",
-              "type": "SR"
-            },
-            {
-              "date": "2027-04-03T05:00Z",
-              "id": "401940525",
-              "label": "Qualifying",
-              "order": [],
-              "state": "pre",
-              "tbd": false,
-              "tv": "Apple TV",
-              "type": "Qual"
-            },
-            {
-              "date": "2027-04-04T05:00Z",
-              "id": "401940526",
-              "label": "Race",
-              "order": [],
-              "state": "pre",
-              "tbd": false,
-              "tv": "Apple TV",
-              "type": "Race"
-            }
-          ],
-          "short": "Moët & Chandon Australian Grand Prix",
-          "start": "2027-04-02T01:30Z"
-        }
-      ],
-      "published": true,
-      "year": 2027
-    },
-    "over": true,
-    "season": 2026
+    "names": {},
+    "nextSeason": null,
+    "over": false,
+    "season": 2027
   },
-  "generatedAt": "2026-12-31T17:56:08.171Z",
+  "generatedAt": "2027-01-01T18:17:13.735Z",
   "sources": {
     "f1": {
-      "at": "2026-12-31T17:56:08.171Z",
+      "at": "2027-01-01T18:17:13.735Z",
       "ok": true
     },
     "team:purdue-fb": {
-      "at": "2026-12-31T17:56:08.171Z",
+      "at": "2027-01-01T18:17:13.735Z",
       "ok": true
     },
     "team:purdue-mbb": {
-      "at": "2026-12-31T17:56:08.171Z",
+      "at": "2027-01-01T18:17:13.735Z",
       "ok": true
     },
     "tennis": {
-      "at": "2026-12-31T17:56:08.171Z",
+      "at": "2027-01-01T18:17:13.735Z",
       "ok": true
     }
   },
@@ -5556,7 +4228,37 @@
         },
         "live": null,
         "name": "Daniil Medvedev",
-        "next": null,
+        "next": {
+          "court": "",
+          "date": "2027-01-04T05:00Z",
+          "detail": "Scheduled",
+          "event": "Brisbane International",
+          "eventId": "970-2027",
+          "id": "187773",
+          "major": false,
+          "players": [
+            {
+              "id": "2383",
+              "name": "Daniil Medvedev",
+              "rank": 2,
+              "sets": [],
+              "short": "D. Medvedev",
+              "winner": false
+            },
+            {
+              "id": "2860",
+              "name": "Denis Shapovalov",
+              "rank": null,
+              "sets": [],
+              "short": "D. Shapovalov",
+              "winner": false
+            }
+          ],
+          "round": "Round 1",
+          "state": "pre",
+          "tbd": true,
+          "tv": null
+        },
         "points": 4220,
         "prev": 5,
         "rank": 5,
@@ -5989,7 +4691,9 @@
       {
         "champion": null,
         "end": "2027-01-11T04:59Z",
-        "followed": [],
+        "followed": [
+          "Medvedev"
+        ],
         "id": "970-2027",
         "major": false,
         "name": "Brisbane International presented by ANZ",
@@ -6004,9 +4708,9 @@
         "id": "925-2027",
         "major": false,
         "name": "ASB Classic",
-        "phase": "pre",
+        "phase": "in",
         "short": "ASB Classic",
-        "start": "2027-01-04T05:00Z"
+        "start": "2027-01-01T05:00Z"
       },
       {
         "champion": null,
@@ -6084,6 +4788,17 @@
         "phase": "pre",
         "short": "IEB+ Argentina Open",
         "start": "2027-02-06T05:00Z"
+      },
+      {
+        "champion": null,
+        "end": "2027-02-21T04:59Z",
+        "followed": [],
+        "id": "119-2027",
+        "major": false,
+        "name": "Qatar ExxonMobil Open",
+        "phase": "pre",
+        "short": "Qatar ExxonMobil Open",
+        "start": "2027-02-13T05:00Z"
       }
     ]
   },
